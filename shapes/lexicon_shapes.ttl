@@ -1,0 +1,128 @@
+@prefix sh:       <http://www.w3.org/ns/shacl#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix skos:     <http://www.w3.org/2004/02/skos/core#> .
+@prefix ontolex:  <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix lime:     <http://www.w3.org/ns/lemon/lime#> .
+@prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
+@prefix lexinfo:  <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix lind:     <https://example.org/lexlink-nds/ontology#> .
+@prefix shp:      <https://example.org/lexlink-nds/shapes#> .
+
+# ---------------------------------------------------------------------------
+# SHACL-Regeln zur Qualitätssicherung des Knowledge Graphs
+# ---------------------------------------------------------------------------
+
+shp:LexicalEntryShape
+    a sh:NodeShape ;
+    sh:targetClass ontolex:LexicalEntry ;
+    sh:property [
+        sh:path ontolex:canonicalForm ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class ontolex:Form ;
+        sh:message "Jeder Eintrag braucht genau eine Grundform."@de ;
+    ] ;
+    sh:property [
+        sh:path ontolex:sense ;
+        sh:minCount 1 ;
+        sh:class ontolex:LexicalSense ;
+        sh:message "Jeder Eintrag braucht mindestens eine Bedeutung."@de ;
+    ] ;
+    sh:property [
+        sh:path lexinfo:partOfSpeech ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( lexinfo:noun lexinfo:verb lexinfo:adjective lexinfo:adverb ) ;
+        sh:message "Wortart fehlt oder liegt außerhalb des erlaubten Inventars."@de ;
+    ] ;
+    sh:property [
+        sh:path lexinfo:gender ;
+        sh:maxCount 1 ;
+        sh:in ( lexinfo:masculine lexinfo:feminine lexinfo:neuter ) ;
+    ] ;
+    sh:property [
+        sh:path lind:sourceDictionary ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class lime:Lexicon ;
+        sh:message "Herkunftswörterbuch muss angegeben sein (Provenienz)."@de ;
+    ] .
+
+# Nur Substantive tragen ein Genus.
+shp:GenderOnlyNounsShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf lexinfo:gender ;
+    sh:property [
+        sh:path lexinfo:partOfSpeech ;
+        sh:hasValue lexinfo:noun ;
+        sh:message "Genus ist nur bei Substantiven zulässig."@de ;
+    ] .
+
+shp:FormShape
+    a sh:NodeShape ;
+    sh:targetClass ontolex:Form ;
+    sh:property [
+        sh:path ontolex:writtenRep ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "nds" ) ;
+        sh:minLength 1 ;
+        sh:message "Schreibform muss als niederdeutsches Literal (@nds) vorliegen."@de ;
+    ] ;
+    sh:property [
+        sh:path lind:normalizedRep ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:pattern "^[a-z]+$" ;
+        sh:message "Normalisierte Form: genau eine, nur Kleinbuchstaben a-z."@de ;
+    ] .
+
+shp:SenseShape
+    a sh:NodeShape ;
+    sh:targetClass ontolex:LexicalSense ;
+    sh:property [
+        sh:path skos:definition ;
+        sh:minCount 1 ;
+        sh:languageIn ( "de" ) ;
+        sh:message "Jede Bedeutung braucht eine standarddeutsche Definition (@de)."@de ;
+    ] ;
+    sh:property [
+        sh:path ontolex:reference ;
+        sh:maxCount 1 ;
+        sh:class skos:Concept ;
+        sh:message "Verweis muss auf ein Konzept der Begriffsliste zeigen."@de ;
+        sh:severity sh:Violation ;
+    ] .
+
+shp:CorrespondenceShape
+    a sh:NodeShape ;
+    sh:targetClass lind:DialectalCorrespondence ;
+    sh:property [ sh:path vartrans:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ontolex:LexicalEntry ] ;
+    sh:property [ sh:path vartrans:target ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ontolex:LexicalEntry ] ;
+    sh:property [
+        sh:path lind:confidence ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ; sh:maxInclusive 1 ;
+        sh:message "Konfidenz muss zwischen 0 und 1 liegen."@de ;
+    ] ;
+    # Quelle und Ziel müssen aus verschiedenen Wörterbüchern stammen.
+    sh:sparql [
+        sh:message "Entsprechung verbindet zwei Einträge desselben Wörterbuchs."@de ;
+        sh:select """
+            PREFIX vartrans: <http://www.w3.org/ns/lemon/vartrans#>
+            PREFIX lind: <https://example.org/lexlink-nds/ontology#>
+            SELECT $this WHERE {
+                $this vartrans:source/lind:sourceDictionary ?d ;
+                      vartrans:target/lind:sourceDictionary ?d .
+            }""" ;
+    ] .
+
+# Wenig sichere Entsprechungen werden nicht abgelehnt, aber zur Prüfung markiert.
+shp:LowConfidenceShape
+    a sh:NodeShape ;
+    sh:targetClass lind:DialectalCorrespondence ;
+    sh:property [
+        sh:path lind:confidence ;
+        sh:minInclusive 0.7 ;
+        sh:severity sh:Warning ;
+        sh:message "Konfidenz unter 0,7: Entsprechung bitte manuell prüfen."@de ;
+    ] .

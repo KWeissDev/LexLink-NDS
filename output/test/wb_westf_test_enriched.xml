@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Westfälisches Testwörterbuch (Demo)</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Synthetische TESTDATEN für LexLink-NDS. Bei der Entwicklung nicht verwendet. Keine zitierfähigen Wörterbuchangaben.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Fiktive Auszüge, orthographisch angelehnt an westfälische Schreibungen.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="tw_haun" xml:lang="nds">
+        <form type="lemma">
+          <orth>Haun</orth>
+        </form>
+        <form type="normalized">
+          <orth>hon</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="tw_haun.s1">
+          <def xml:lang="de">Henne, Haushuhn</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C101" cert="high">C101</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_hohn" cert="high">tn_hohn</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_braut" xml:lang="nds">
+        <form type="lemma">
+          <orth>Braut</orth>
+        </form>
+        <form type="normalized">
+          <orth>brot</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="tw_braut.s1">
+          <def xml:lang="de">Brot, Brotlaib</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C102" cert="high">C102</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_broot" cert="high">tn_broot</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_flees" xml:lang="nds">
+        <form type="lemma">
+          <orth>Flees</orth>
+        </form>
+        <form type="normalized">
+          <orth>fles</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="tw_flees.s1">
+          <def xml:lang="de">Fleisch, Speise</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C103" cert="high">C103</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_fleesch" cert="high">tn_fleesch</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_stein" xml:lang="nds">
+        <form type="lemma">
+          <orth>Stein</orth>
+        </form>
+        <form type="normalized">
+          <orth>sten</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="tw_stein.s1">
+          <def xml:lang="de">Felsbrocken</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_steen" cert="high">tn_steen</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_bein" xml:lang="nds">
+        <form type="lemma">
+          <orth>Bein</orth>
+        </form>
+        <form type="normalized">
+          <orth>ben</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="tw_bein.s1">
+          <def xml:lang="de">Knochen, Bein</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C105" cert="high">C105</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_been" cert="high">tn_been</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_tied" xml:lang="nds">
+        <form type="lemma">
+          <orth>Tied</orth>
+        </form>
+        <form type="normalized">
+          <orth>tid</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="tw_tied.s1">
+          <def xml:lang="de">Zeitpunkt</def>
+        </sense>
+      </entry>
+      <entry xml:id="tw_aerpel" xml:lang="nds">
+        <form type="lemma">
+          <orth>Ärpel</orth>
+        </form>
+        <form type="normalized">
+          <orth>erpel</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="tw_aerpel.s1">
+          <def xml:lang="de">Erdapfel</def>
+        </sense>
+      </entry>
+      <entry xml:id="tw_pier" xml:lang="nds">
+        <form type="lemma">
+          <orth>Pier</orth>
+        </form>
+        <form type="normalized">
+          <orth>pir</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="tw_pier.s1">
+          <def xml:lang="de">Wurm, Regenwurm</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C108" cert="high">C108</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_regenworm" cert="high">tn_regenworm</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_huelen" xml:lang="nds">
+        <form type="lemma">
+          <orth>hülen</orth>
+        </form>
+        <form type="normalized">
+          <orth>hulen</orth>
+        </form>
+        <gramGrp>
+          <pos norm="VERB">Verb</pos>
+        </gramGrp>
+        <sense xml:id="tw_huelen.s1">
+          <def xml:lang="de">weinen</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C109" cert="high">C109</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_blarren" cert="high">tn_blarren</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_arbaiten" xml:lang="nds">
+        <form type="lemma">
+          <orth>arbaiten</orth>
+        </form>
+        <form type="normalized">
+          <orth>arbaiten</orth>
+        </form>
+        <gramGrp>
+          <pos norm="VERB">Verb</pos>
+        </gramGrp>
+        <sense xml:id="tw_arbaiten.s1">
+          <def xml:lang="de">schaffen</def>
+        </sense>
+      </entry>
+      <entry xml:id="tw_fix" xml:lang="nds">
+        <form type="lemma">
+          <orth>fix</orth>
+        </form>
+        <form type="normalized">
+          <orth>fix</orth>
+        </form>
+        <gramGrp>
+          <pos norm="ADJ">Adj.</pos>
+        </gramGrp>
+        <sense xml:id="tw_fix.s1">
+          <def xml:lang="de">schnell</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C111" cert="high">C111</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_test_enriched.xml#tn_gau" cert="high">tn_gau</ref>
+        </xr>
+      </entry>
+      <entry xml:id="tw_paettken" xml:lang="nds">
+        <form type="lemma">
+          <orth>Pättken</orth>
+        </form>
+        <form type="normalized">
+          <orth>petken</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="tw_paettken.s1">
+          <def xml:lang="de">Fußweg, Pfad</def>
+        </sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

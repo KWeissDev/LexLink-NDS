@@ -1,0 +1,16 @@
+# Alle automatisch gefundenen dialektalen Entsprechungen mit Konzept und Konfidenz
+PREFIX ontolex:  <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX vartrans: <http://www.w3.org/ns/lemon/vartrans#>
+PREFIX skos:     <http://www.w3.org/2004/02/skos/core#>
+PREFIX lind:     <https://example.org/lexlink-nds/ontology#>
+
+SELECT ?formA ?formB ?begriff ?konfidenz WHERE {
+  ?rel a lind:DialectalCorrespondence ;
+       vartrans:source/ontolex:canonicalForm/ontolex:writtenRep ?formA ;
+       vartrans:target/ontolex:canonicalForm/ontolex:writtenRep ?formB ;
+       lind:confidence ?konfidenz .
+  OPTIONAL {
+    ?rel vartrans:source/ontolex:sense/ontolex:reference/skos:prefLabel ?begriff .
+  }
+}
+ORDER BY DESC(?konfidenz)

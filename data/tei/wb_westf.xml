@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Kleines Westfälisches Wörterbuch (Demo)</title></titleStmt>
+      <publicationStmt><p>Synthetische Beispieldaten für das Demo-Projekt LexLink-NDS. Keine zitierfähigen Wörterbuchangaben.</p></publicationStmt>
+      <sourceDesc><p>Fiktive Auszüge, orthographisch angelehnt an westfälische Schreibungen.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="wf_hius" xml:lang="nds">
+        <form type="lemma"><orth>Hius</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="wf_hius.s1"><def xml:lang="de">Wohnhaus</def></sense>
+      </entry>
+      <entry xml:id="wf_woater" xml:lang="nds">
+        <form type="lemma"><orth>Woater</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="wf_woater.s1"><def xml:lang="de">Wasser, Trinkwasser</def></sense>
+      </entry>
+      <entry xml:id="wf_appel" xml:lang="nds">
+        <form type="lemma"><orth>Appel</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_appel.s1"><def xml:lang="de">Apfel (Frucht)</def></sense>
+      </entry>
+      <entry xml:id="wf_piaerd" xml:lang="nds">
+        <form type="lemma"><orth>Piärd</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="wf_piaerd.s1"><def xml:lang="de">Pferd</def></sense>
+      </entry>
+      <entry xml:id="wf_kiaerke" xml:lang="nds">
+        <form type="lemma"><orth>Kiärke</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_kiaerke.s1"><def xml:lang="de">Kirche</def></sense>
+      </entry>
+      <entry xml:id="wf_kueern" xml:lang="nds">
+        <form type="lemma"><orth>küern</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="wf_kueern.s1"><def xml:lang="de">sprechen, sich unterhalten</def></sense>
+      </entry>
+      <entry xml:id="wf_wicht" xml:lang="nds">
+        <form type="lemma"><orth>Wicht</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="wf_wicht.s1"><def xml:lang="de">Mädchen</def></sense>
+      </entry>
+      <entry xml:id="wf_junge" xml:lang="nds">
+        <form type="lemma"><orth>Junge</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_junge.s1"><def xml:lang="de">Junge</def></sense>
+      </entry>
+      <entry xml:id="wf_miaelk" xml:lang="nds">
+        <form type="lemma"><orth>Miälk</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_miaelk.s1"><def xml:lang="de">Milch</def></sense>
+      </entry>
+      <entry xml:id="wf_botter" xml:lang="nds">
+        <form type="lemma"><orth>Botter</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_botter.s1"><def xml:lang="de">Butter</def></sense>
+      </entry>
+      <entry xml:id="wf_kiese" xml:lang="nds">
+        <form type="lemma"><orth>Kiese</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_kiese.s1"><def xml:lang="de">Käse</def></sense>
+      </entry>
+      <entry xml:id="wf_fisk" xml:lang="nds">
+        <form type="lemma"><orth>Fisk</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_fisk.s1"><def xml:lang="de">Wassertier mit Kiemen</def></sense>
+      </entry>
+      <entry xml:id="wf_kopp" xml:lang="nds">
+        <form type="lemma"><orth>Kopp</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_kopp.s1"><def xml:lang="de">Haupt</def></sense>
+      </entry>
+      <entry xml:id="wf_faut" xml:lang="nds">
+        <form type="lemma"><orth>Faut</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_faut.s1"><def xml:lang="de">unterer Teil des Beines</def></sense>
+      </entry>
+      <entry xml:id="wf_lueck" xml:lang="nds">
+        <form type="lemma"><orth>lück</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="wf_lueck.s1"><def xml:lang="de">klein, gering</def></sense>
+      </entry>
+      <entry xml:id="wf_graut" xml:lang="nds">
+        <form type="lemma"><orth>graut</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="wf_graut.s1"><def xml:lang="de">von bedeutender Größe</def></sense>
+      </entry>
+      <entry xml:id="wf_dag" xml:lang="nds">
+        <form type="lemma"><orth>Dag</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_dag.s1"><def xml:lang="de">Tag</def></sense>
+      </entry>
+      <entry xml:id="wf_swien" xml:lang="nds">
+        <form type="lemma"><orth>Swien</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="wf_swien.s1"><def xml:lang="de">Schwein</def></sense>
+      </entry>
+      <entry xml:id="wf_kau" xml:lang="nds">
+        <form type="lemma"><orth>Kau</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_kau.s1"><def xml:lang="de">weibliches Rind</def></sense>
+      </entry>
+      <entry xml:id="wf_katte" xml:lang="nds">
+        <form type="lemma"><orth>Katte</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_katte.s1"><def xml:lang="de">Katze</def></sense>
+      </entry>
+      <entry xml:id="wf_baum" xml:lang="nds">
+        <form type="lemma"><orth>Baum</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_baum.s1"><def xml:lang="de">Baum</def></sense>
+      </entry>
+      <entry xml:id="wf_sunne" xml:lang="nds">
+        <form type="lemma"><orth>Sunne</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_sunne.s1"><def xml:lang="de">Tagesgestirn</def></sense>
+      </entry>
+      <entry xml:id="wf_maond" xml:lang="nds">
+        <form type="lemma"><orth>Maond</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_maond.s1"><def xml:lang="de">Erdtrabant</def></sense>
+      </entry>
+      <entry xml:id="wf_riaegen" xml:lang="nds">
+        <form type="lemma"><orth>Riägen</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_riaegen.s1"><def xml:lang="de">Regen</def></sense>
+      </entry>
+      <entry xml:id="wf_snei" xml:lang="nds">
+        <form type="lemma"><orth>Snei</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="wf_snei.s1"><def xml:lang="de">Schnee</def></sense>
+      </entry>
+      <entry xml:id="wf_pogge" xml:lang="nds">
+        <form type="lemma"><orth>Pogge</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_pogge.s1"><def xml:lang="de">Frosch</def></sense>
+      </entry>
+      <entry xml:id="wf_kiepe" xml:lang="nds">
+        <form type="lemma"><orth>Kiepe</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="wf_kiepe.s1"><def xml:lang="de">Rückentragkorb</def></sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

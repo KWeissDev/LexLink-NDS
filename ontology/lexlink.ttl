@@ -1,0 +1,55 @@
+@prefix lind:     <https://example.org/lexlink-nds/ontology#> .
+@prefix owl:      <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:     <http://www.w3.org/2004/02/skos/core#> .
+@prefix ontolex:  <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
+@prefix dct:      <http://purl.org/dc/terms/> .
+
+# Kleine Erweiterung von OntoLex-Lemon für die Vernetzung dialektaler Wörterbücher.
+<https://example.org/lexlink-nds/ontology>
+    a owl:Ontology ;
+    rdfs:label "LexLink-NDS Ontologie"@de ;
+    dct:description "Erweitert OntoLex-Lemon / vartrans um normalisierte Formen und bewertete dialektale Entsprechungen."@de ;
+    owl:imports <http://www.w3.org/ns/lemon/ontolex>, <http://www.w3.org/ns/lemon/vartrans> .
+
+lind:normalizedRep
+    a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:subPropertyOf ontolex:representation ;
+    rdfs:domain ontolex:Form ;
+    rdfs:range xsd:string ;
+    rdfs:label "normalisierte Schreibung"@de ;
+    rdfs:comment "Regelbasierter Normalisierungsschlüssel einer dialektalen Schreibform."@de .
+
+lind:DialectalCorrespondence
+    a owl:Class ;
+    rdfs:subClassOf vartrans:LexicalRelation ;
+    rdfs:label "dialektale Entsprechung"@de ;
+    rdfs:comment "Zwei Einträge verschiedener Dialektwörterbücher bezeichnen denselben Begriff."@de .
+
+lind:correspondence
+    a skos:Concept ;
+    skos:prefLabel "dialektale Entsprechung"@de .
+
+lind:confidence
+    a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain vartrans:LexicalRelation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "Konfidenz"@de ;
+    rdfs:comment "Automatisch berechnete Ähnlichkeit (0 bis 1)."@de .
+
+lind:formSimilarity  a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain vartrans:LexicalRelation ; rdfs:range xsd:decimal ; rdfs:label "Formähnlichkeit"@de .
+lind:glossSimilarity a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain vartrans:LexicalRelation ; rdfs:range xsd:decimal ; rdfs:label "Bedeutungsähnlichkeit"@de .
+
+lind:matchMethod
+    a owl:DatatypeProperty ;
+    rdfs:domain vartrans:LexicalRelation ;
+    rdfs:range xsd:string ;
+    rdfs:label "Verfahren"@de .
+
+lind:sourceDictionary
+    a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain ontolex:LexicalEntry ;
+    owl:inverseOf <http://www.w3.org/ns/lemon/lime#entry> ;
+    rdfs:label "stammt aus Wörterbuch"@de .

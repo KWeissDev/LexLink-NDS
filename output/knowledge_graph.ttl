@@ -1,0 +1,1465 @@
+@prefix concept: <https://example.org/lexlink-nds/data/concept/> .
+@prefix data: <https://example.org/lexlink-nds/data/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix entry: <https://example.org/lexlink-nds/data/entry/> .
+@prefix form: <https://example.org/lexlink-nds/data/form/> .
+@prefix lexicon: <https://example.org/lexlink-nds/data/lexicon/> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lind: <https://example.org/lexlink-nds/ontology#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix relation: <https://example.org/lexlink-nds/data/relation/> .
+@prefix sense: <https://example.org/lexlink-nds/data/sense/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+entry:nn_eekhoorn a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Eekhoorn"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_eekhoorn ;
+    ontolex:sense sense:nn_eekhoorn.s1 ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_hingst a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Hingst"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_hingst ;
+    ontolex:sense sense:nn_hingst.s1 ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:wf_kiepe a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kiepe"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_kiepe ;
+    ontolex:sense sense:wf_kiepe.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_pogge a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Pogge"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_pogge ;
+    ontolex:sense sense:wf_pogge.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+form:nn_appel a ontolex:Form ;
+    ontolex:writtenRep "Appel"@nds ;
+    lind:normalizedRep "apel" .
+
+form:nn_boom a ontolex:Form ;
+    ontolex:writtenRep "Boom"@nds ;
+    lind:normalizedRep "bom" .
+
+form:nn_botter a ontolex:Form ;
+    ontolex:writtenRep "Botter"@nds ;
+    lind:normalizedRep "boter" .
+
+form:nn_dag a ontolex:Form ;
+    ontolex:writtenRep "Dag"@nds ;
+    lind:normalizedRep "dag" .
+
+form:nn_deern a ontolex:Form ;
+    ontolex:writtenRep "Deern"@nds ;
+    lind:normalizedRep "dern" .
+
+form:nn_eekhoorn a ontolex:Form ;
+    ontolex:writtenRep "Eekhoorn"@nds ;
+    lind:normalizedRep "ekhorn" .
+
+form:nn_fisch a ontolex:Form ;
+    ontolex:writtenRep "Fisch"@nds ;
+    lind:normalizedRep "fisk" .
+
+form:nn_foot a ontolex:Form ;
+    ontolex:writtenRep "Foot"@nds ;
+    lind:normalizedRep "fot" .
+
+form:nn_groot a ontolex:Form ;
+    ontolex:writtenRep "groot"@nds ;
+    lind:normalizedRep "grot" .
+
+form:nn_hingst a ontolex:Form ;
+    ontolex:writtenRep "Hingst"@nds ;
+    lind:normalizedRep "hingst" .
+
+form:nn_huus a ontolex:Form ;
+    ontolex:writtenRep "Huus"@nds ;
+    lind:normalizedRep "hus" .
+
+form:nn_jung a ontolex:Form ;
+    ontolex:writtenRep "Jung"@nds ;
+    lind:normalizedRep "jung" .
+
+form:nn_kark a ontolex:Form ;
+    ontolex:writtenRep "Kark"@nds ;
+    lind:normalizedRep "kark" .
+
+form:nn_katt a ontolex:Form ;
+    ontolex:writtenRep "Katt"@nds ;
+    lind:normalizedRep "kat" .
+
+form:nn_kees a ontolex:Form ;
+    ontolex:writtenRep "Kees"@nds ;
+    lind:normalizedRep "kes" .
+
+form:nn_koh a ontolex:Form ;
+    ontolex:writtenRep "Koh"@nds ;
+    lind:normalizedRep "ko" .
+
+form:nn_kopp a ontolex:Form ;
+    ontolex:writtenRep "Kopp"@nds ;
+    lind:normalizedRep "kop" .
+
+form:nn_luett a ontolex:Form ;
+    ontolex:writtenRep "lütt"@nds ;
+    lind:normalizedRep "lut" .
+
+form:nn_maand a ontolex:Form ;
+    ontolex:writtenRep "Maand"@nds ;
+    lind:normalizedRep "mand" .
+
+form:nn_melk a ontolex:Form ;
+    ontolex:writtenRep "Melk"@nds ;
+    lind:normalizedRep "melk" .
+
+form:nn_peerd a ontolex:Form ;
+    ontolex:writtenRep "Peerd"@nds ;
+    lind:normalizedRep "perd" .
+
+form:nn_regen a ontolex:Form ;
+    ontolex:writtenRep "Regen"@nds ;
+    lind:normalizedRep "regen" .
+
+form:nn_snacken a ontolex:Form ;
+    ontolex:writtenRep "snacken"@nds ;
+    lind:normalizedRep "snaken" .
+
+form:nn_snee a ontolex:Form ;
+    ontolex:writtenRep "Snee"@nds ;
+    lind:normalizedRep "sne" .
+
+form:nn_suenn a ontolex:Form ;
+    ontolex:writtenRep "Sünn"@nds ;
+    lind:normalizedRep "sun" .
+
+form:nn_swien a ontolex:Form ;
+    ontolex:writtenRep "Swien"@nds ;
+    lind:normalizedRep "swin" .
+
+form:nn_water a ontolex:Form ;
+    ontolex:writtenRep "Water"@nds ;
+    lind:normalizedRep "water" .
+
+form:wf_appel a ontolex:Form ;
+    ontolex:writtenRep "Appel"@nds ;
+    lind:normalizedRep "apel" .
+
+form:wf_baum a ontolex:Form ;
+    ontolex:writtenRep "Baum"@nds ;
+    lind:normalizedRep "bom" .
+
+form:wf_botter a ontolex:Form ;
+    ontolex:writtenRep "Botter"@nds ;
+    lind:normalizedRep "boter" .
+
+form:wf_dag a ontolex:Form ;
+    ontolex:writtenRep "Dag"@nds ;
+    lind:normalizedRep "dag" .
+
+form:wf_faut a ontolex:Form ;
+    ontolex:writtenRep "Faut"@nds ;
+    lind:normalizedRep "fot" .
+
+form:wf_fisk a ontolex:Form ;
+    ontolex:writtenRep "Fisk"@nds ;
+    lind:normalizedRep "fisk" .
+
+form:wf_graut a ontolex:Form ;
+    ontolex:writtenRep "graut"@nds ;
+    lind:normalizedRep "grot" .
+
+form:wf_hius a ontolex:Form ;
+    ontolex:writtenRep "Hius"@nds ;
+    lind:normalizedRep "hus" .
+
+form:wf_junge a ontolex:Form ;
+    ontolex:writtenRep "Junge"@nds ;
+    lind:normalizedRep "jung" .
+
+form:wf_katte a ontolex:Form ;
+    ontolex:writtenRep "Katte"@nds ;
+    lind:normalizedRep "kat" .
+
+form:wf_kau a ontolex:Form ;
+    ontolex:writtenRep "Kau"@nds ;
+    lind:normalizedRep "ko" .
+
+form:wf_kiaerke a ontolex:Form ;
+    ontolex:writtenRep "Kiärke"@nds ;
+    lind:normalizedRep "kerk" .
+
+form:wf_kiepe a ontolex:Form ;
+    ontolex:writtenRep "Kiepe"@nds ;
+    lind:normalizedRep "kip" .
+
+form:wf_kiese a ontolex:Form ;
+    ontolex:writtenRep "Kiese"@nds ;
+    lind:normalizedRep "kis" .
+
+form:wf_kopp a ontolex:Form ;
+    ontolex:writtenRep "Kopp"@nds ;
+    lind:normalizedRep "kop" .
+
+form:wf_kueern a ontolex:Form ;
+    ontolex:writtenRep "küern"@nds ;
+    lind:normalizedRep "kuern" .
+
+form:wf_lueck a ontolex:Form ;
+    ontolex:writtenRep "lück"@nds ;
+    lind:normalizedRep "luk" .
+
+form:wf_maond a ontolex:Form ;
+    ontolex:writtenRep "Maond"@nds ;
+    lind:normalizedRep "mand" .
+
+form:wf_miaelk a ontolex:Form ;
+    ontolex:writtenRep "Miälk"@nds ;
+    lind:normalizedRep "melk" .
+
+form:wf_piaerd a ontolex:Form ;
+    ontolex:writtenRep "Piärd"@nds ;
+    lind:normalizedRep "perd" .
+
+form:wf_pogge a ontolex:Form ;
+    ontolex:writtenRep "Pogge"@nds ;
+    lind:normalizedRep "pog" .
+
+form:wf_riaegen a ontolex:Form ;
+    ontolex:writtenRep "Riägen"@nds ;
+    lind:normalizedRep "regen" .
+
+form:wf_snei a ontolex:Form ;
+    ontolex:writtenRep "Snei"@nds ;
+    lind:normalizedRep "sne" .
+
+form:wf_sunne a ontolex:Form ;
+    ontolex:writtenRep "Sunne"@nds ;
+    lind:normalizedRep "sun" .
+
+form:wf_swien a ontolex:Form ;
+    ontolex:writtenRep "Swien"@nds ;
+    lind:normalizedRep "swin" .
+
+form:wf_wicht a ontolex:Form ;
+    ontolex:writtenRep "Wicht"@nds ;
+    lind:normalizedRep "wicht" .
+
+form:wf_woater a ontolex:Form ;
+    ontolex:writtenRep "Woater"@nds ;
+    lind:normalizedRep "water" .
+
+relation:nn_appel--wf_appel a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_appel ;
+    vartrans:target entry:wf_appel ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_boom--wf_baum a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_boom ;
+    vartrans:target entry:wf_baum ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_botter--wf_botter a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_botter ;
+    vartrans:target entry:wf_botter ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_dag--wf_dag a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_dag ;
+    vartrans:target entry:wf_dag ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_deern--wf_wicht a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_deern ;
+    vartrans:target entry:wf_wicht ;
+    lind:confidence 0.9753 ;
+    lind:formSimilarity 0.0114 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_fisch--wf_fisk a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_fisch ;
+    vartrans:target entry:wf_fisk ;
+    lind:confidence 0.9500 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_foot--wf_faut a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_foot ;
+    vartrans:target entry:wf_faut ;
+    lind:confidence 0.9500 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_groot--wf_graut a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_groot ;
+    vartrans:target entry:wf_graut ;
+    lind:confidence 0.9536 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0762 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_huus--wf_hius a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_huus ;
+    vartrans:target entry:wf_hius ;
+    lind:confidence 0.9691 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.4017 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_jung--wf_junge a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_jung ;
+    vartrans:target entry:wf_junge ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_kark--wf_kiaerke a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_kark ;
+    vartrans:target entry:wf_kiaerke ;
+    lind:confidence 0.9826 ;
+    lind:formSimilarity 0.3184 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_katt--wf_katte a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_katt ;
+    vartrans:target entry:wf_katte ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_kees--wf_kiese a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_kees ;
+    vartrans:target entry:wf_kiese ;
+    lind:confidence 0.9795 ;
+    lind:formSimilarity 0.1912 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_koh--wf_kau a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_koh ;
+    vartrans:target entry:wf_kau ;
+    lind:confidence 0.9500 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_kopp--wf_kopp a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_kopp ;
+    vartrans:target entry:wf_kopp ;
+    lind:confidence 0.9750 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_luett--wf_lueck a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_luett ;
+    vartrans:target entry:wf_lueck ;
+    lind:confidence 0.9841 ;
+    lind:formSimilarity 0.3819 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_maand--wf_maond a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_maand ;
+    vartrans:target entry:wf_maond ;
+    lind:confidence 0.9500 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_melk--wf_miaelk a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_melk ;
+    vartrans:target entry:wf_miaelk ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_peerd--wf_piaerd a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_peerd ;
+    vartrans:target entry:wf_piaerd ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_regen--wf_riaegen a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_regen ;
+    vartrans:target entry:wf_riaegen ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_snacken--wf_kueern a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_snacken ;
+    vartrans:target entry:wf_kueern ;
+    lind:confidence 0.9771 ;
+    lind:formSimilarity 0.0883 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_snee--wf_snei a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_snee ;
+    vartrans:target entry:wf_snei ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_suenn--wf_sunne a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_suenn ;
+    vartrans:target entry:wf_sunne ;
+    lind:confidence 0.9500 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_swien--wf_swien a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_swien ;
+    vartrans:target entry:wf_swien ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:nn_water--wf_woater a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_water ;
+    vartrans:target entry:wf_woater ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+sense:nn_appel.s1 a ontolex:LexicalSense ;
+    skos:definition "Apfel"@de ;
+    ontolex:isLexicalizedSenseOf concept:C003 ;
+    ontolex:reference concept:C003 .
+
+sense:nn_boom.s1 a ontolex:LexicalSense ;
+    skos:definition "Baum"@de ;
+    ontolex:isLexicalizedSenseOf concept:C021 ;
+    ontolex:reference concept:C021 .
+
+sense:nn_botter.s1 a ontolex:LexicalSense ;
+    skos:definition "Butter"@de ;
+    ontolex:isLexicalizedSenseOf concept:C010 ;
+    ontolex:reference concept:C010 .
+
+sense:nn_dag.s1 a ontolex:LexicalSense ;
+    skos:definition "Tag"@de ;
+    ontolex:isLexicalizedSenseOf concept:C017 ;
+    ontolex:reference concept:C017 .
+
+sense:nn_deern.s1 a ontolex:LexicalSense ;
+    skos:definition "Mädchen, junge Frau"@de ;
+    ontolex:isLexicalizedSenseOf concept:C007 ;
+    ontolex:reference concept:C007 .
+
+sense:nn_eekhoorn.s1 a ontolex:LexicalSense ;
+    skos:definition "Eichhörnchen"@de ;
+    ontolex:isLexicalizedSenseOf concept:C027 ;
+    ontolex:reference concept:C027 .
+
+sense:nn_fisch.s1 a ontolex:LexicalSense ;
+    skos:definition "Fisch"@de ;
+    ontolex:isLexicalizedSenseOf concept:C012 ;
+    ontolex:reference concept:C012 .
+
+sense:nn_foot.s1 a ontolex:LexicalSense ;
+    skos:definition "Fuß"@de ;
+    ontolex:isLexicalizedSenseOf concept:C014 ;
+    ontolex:reference concept:C014 .
+
+sense:nn_groot.s1 a ontolex:LexicalSense ;
+    skos:definition "groß"@de ;
+    ontolex:isLexicalizedSenseOf concept:C016 ;
+    ontolex:reference concept:C016 .
+
+sense:nn_hingst.s1 a ontolex:LexicalSense ;
+    skos:definition "Hengst, männliches Pferd"@de ;
+    ontolex:isLexicalizedSenseOf concept:C026 ;
+    ontolex:reference concept:C026 .
+
+sense:nn_huus.s1 a ontolex:LexicalSense ;
+    skos:definition "Haus, Wohngebäude"@de ;
+    ontolex:isLexicalizedSenseOf concept:C001 ;
+    ontolex:reference concept:C001 .
+
+sense:nn_jung.s1 a ontolex:LexicalSense ;
+    skos:definition "Junge, Knabe"@de ;
+    ontolex:isLexicalizedSenseOf concept:C008 ;
+    ontolex:reference concept:C008 .
+
+sense:nn_kark.s1 a ontolex:LexicalSense ;
+    skos:definition "Kirche, Gotteshaus"@de ;
+    ontolex:isLexicalizedSenseOf concept:C005 ;
+    ontolex:reference concept:C005 .
+
+sense:nn_katt.s1 a ontolex:LexicalSense ;
+    skos:definition "Katze"@de ;
+    ontolex:isLexicalizedSenseOf concept:C020 ;
+    ontolex:reference concept:C020 .
+
+sense:nn_kees.s1 a ontolex:LexicalSense ;
+    skos:definition "Käse"@de ;
+    ontolex:isLexicalizedSenseOf concept:C011 ;
+    ontolex:reference concept:C011 .
+
+sense:nn_koh.s1 a ontolex:LexicalSense ;
+    skos:definition "Kuh"@de ;
+    ontolex:isLexicalizedSenseOf concept:C019 ;
+    ontolex:reference concept:C019 .
+
+sense:nn_kopp.s1 a ontolex:LexicalSense ;
+    skos:definition "Kopf"@de ;
+    ontolex:isLexicalizedSenseOf concept:C013 ;
+    ontolex:reference concept:C013 .
+
+sense:nn_luett.s1 a ontolex:LexicalSense ;
+    skos:definition "klein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C015 ;
+    ontolex:reference concept:C015 .
+
+sense:nn_maand.s1 a ontolex:LexicalSense ;
+    skos:definition "Mond"@de ;
+    ontolex:isLexicalizedSenseOf concept:C023 ;
+    ontolex:reference concept:C023 .
+
+sense:nn_melk.s1 a ontolex:LexicalSense ;
+    skos:definition "Milch"@de ;
+    ontolex:isLexicalizedSenseOf concept:C009 ;
+    ontolex:reference concept:C009 .
+
+sense:nn_peerd.s1 a ontolex:LexicalSense ;
+    skos:definition "Pferd"@de ;
+    ontolex:isLexicalizedSenseOf concept:C004 ;
+    ontolex:reference concept:C004 .
+
+sense:nn_regen.s1 a ontolex:LexicalSense ;
+    skos:definition "Regen, Niederschlag"@de ;
+    ontolex:isLexicalizedSenseOf concept:C024 ;
+    ontolex:reference concept:C024 .
+
+sense:nn_snacken.s1 a ontolex:LexicalSense ;
+    skos:definition "sprechen, reden"@de ;
+    ontolex:isLexicalizedSenseOf concept:C006 ;
+    ontolex:reference concept:C006 .
+
+sense:nn_snee.s1 a ontolex:LexicalSense ;
+    skos:definition "Schnee"@de ;
+    ontolex:isLexicalizedSenseOf concept:C025 ;
+    ontolex:reference concept:C025 .
+
+sense:nn_suenn.s1 a ontolex:LexicalSense ;
+    skos:definition "Sonne"@de ;
+    ontolex:isLexicalizedSenseOf concept:C022 ;
+    ontolex:reference concept:C022 .
+
+sense:nn_swien.s1 a ontolex:LexicalSense ;
+    skos:definition "Schwein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C018 ;
+    ontolex:reference concept:C018 .
+
+sense:nn_water.s1 a ontolex:LexicalSense ;
+    skos:definition "Wasser"@de ;
+    ontolex:isLexicalizedSenseOf concept:C002 ;
+    ontolex:reference concept:C002 .
+
+sense:wf_appel.s1 a ontolex:LexicalSense ;
+    skos:definition "Apfel (Frucht)"@de ;
+    ontolex:isLexicalizedSenseOf concept:C003 ;
+    ontolex:reference concept:C003 .
+
+sense:wf_baum.s1 a ontolex:LexicalSense ;
+    skos:definition "Baum"@de ;
+    ontolex:isLexicalizedSenseOf concept:C021 ;
+    ontolex:reference concept:C021 .
+
+sense:wf_botter.s1 a ontolex:LexicalSense ;
+    skos:definition "Butter"@de ;
+    ontolex:isLexicalizedSenseOf concept:C010 ;
+    ontolex:reference concept:C010 .
+
+sense:wf_dag.s1 a ontolex:LexicalSense ;
+    skos:definition "Tag"@de ;
+    ontolex:isLexicalizedSenseOf concept:C017 ;
+    ontolex:reference concept:C017 .
+
+sense:wf_faut.s1 a ontolex:LexicalSense ;
+    skos:definition "unterer Teil des Beines"@de .
+
+sense:wf_fisk.s1 a ontolex:LexicalSense ;
+    skos:definition "Wassertier mit Kiemen"@de .
+
+sense:wf_graut.s1 a ontolex:LexicalSense ;
+    skos:definition "von bedeutender Größe"@de .
+
+sense:wf_hius.s1 a ontolex:LexicalSense ;
+    skos:definition "Wohnhaus"@de .
+
+sense:wf_junge.s1 a ontolex:LexicalSense ;
+    skos:definition "Junge"@de ;
+    ontolex:isLexicalizedSenseOf concept:C008 ;
+    ontolex:reference concept:C008 .
+
+sense:wf_katte.s1 a ontolex:LexicalSense ;
+    skos:definition "Katze"@de ;
+    ontolex:isLexicalizedSenseOf concept:C020 ;
+    ontolex:reference concept:C020 .
+
+sense:wf_kau.s1 a ontolex:LexicalSense ;
+    skos:definition "weibliches Rind"@de .
+
+sense:wf_kiaerke.s1 a ontolex:LexicalSense ;
+    skos:definition "Kirche"@de ;
+    ontolex:isLexicalizedSenseOf concept:C005 ;
+    ontolex:reference concept:C005 .
+
+sense:wf_kiepe.s1 a ontolex:LexicalSense ;
+    skos:definition "Rückentragkorb"@de .
+
+sense:wf_kiese.s1 a ontolex:LexicalSense ;
+    skos:definition "Käse"@de ;
+    ontolex:isLexicalizedSenseOf concept:C011 ;
+    ontolex:reference concept:C011 .
+
+sense:wf_kopp.s1 a ontolex:LexicalSense ;
+    skos:definition "Haupt"@de ;
+    ontolex:isLexicalizedSenseOf concept:C013 ;
+    ontolex:reference concept:C013 .
+
+sense:wf_kueern.s1 a ontolex:LexicalSense ;
+    skos:definition "sprechen, sich unterhalten"@de ;
+    ontolex:isLexicalizedSenseOf concept:C006 ;
+    ontolex:reference concept:C006 .
+
+sense:wf_lueck.s1 a ontolex:LexicalSense ;
+    skos:definition "klein, gering"@de ;
+    ontolex:isLexicalizedSenseOf concept:C015 ;
+    ontolex:reference concept:C015 .
+
+sense:wf_maond.s1 a ontolex:LexicalSense ;
+    skos:definition "Erdtrabant"@de .
+
+sense:wf_miaelk.s1 a ontolex:LexicalSense ;
+    skos:definition "Milch"@de ;
+    ontolex:isLexicalizedSenseOf concept:C009 ;
+    ontolex:reference concept:C009 .
+
+sense:wf_piaerd.s1 a ontolex:LexicalSense ;
+    skos:definition "Pferd"@de ;
+    ontolex:isLexicalizedSenseOf concept:C004 ;
+    ontolex:reference concept:C004 .
+
+sense:wf_pogge.s1 a ontolex:LexicalSense ;
+    skos:definition "Frosch"@de ;
+    ontolex:isLexicalizedSenseOf concept:C028 ;
+    ontolex:reference concept:C028 .
+
+sense:wf_riaegen.s1 a ontolex:LexicalSense ;
+    skos:definition "Regen"@de ;
+    ontolex:isLexicalizedSenseOf concept:C024 ;
+    ontolex:reference concept:C024 .
+
+sense:wf_snei.s1 a ontolex:LexicalSense ;
+    skos:definition "Schnee"@de ;
+    ontolex:isLexicalizedSenseOf concept:C025 ;
+    ontolex:reference concept:C025 .
+
+sense:wf_sunne.s1 a ontolex:LexicalSense ;
+    skos:definition "Tagesgestirn"@de .
+
+sense:wf_swien.s1 a ontolex:LexicalSense ;
+    skos:definition "Schwein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C018 ;
+    ontolex:reference concept:C018 .
+
+sense:wf_wicht.s1 a ontolex:LexicalSense ;
+    skos:definition "Mädchen"@de ;
+    ontolex:isLexicalizedSenseOf concept:C007 ;
+    ontolex:reference concept:C007 .
+
+sense:wf_woater.s1 a ontolex:LexicalSense ;
+    skos:definition "Wasser, Trinkwasser"@de ;
+    ontolex:isLexicalizedSenseOf concept:C002 ;
+    ontolex:reference concept:C002 .
+
+concept:C001 a skos:Concept ;
+    skos:altLabel "Gebäude"@de,
+        "Wohngebäude"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C001" ;
+    skos:prefLabel "Haus"@de .
+
+concept:C012 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C012" ;
+    skos:prefLabel "Fisch"@de .
+
+concept:C014 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C014" ;
+    skos:prefLabel "Fuß"@de .
+
+concept:C016 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C016" ;
+    skos:prefLabel "groß"@de .
+
+concept:C019 a skos:Concept ;
+    skos:altLabel "Rind"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C019" ;
+    skos:prefLabel "Kuh"@de .
+
+concept:C022 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C022" ;
+    skos:prefLabel "Sonne"@de .
+
+concept:C023 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C023" ;
+    skos:prefLabel "Mond"@de .
+
+concept:C026 a skos:Concept ;
+    skos:altLabel "männliches Pferd"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C026" ;
+    skos:prefLabel "Hengst"@de .
+
+concept:C027 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C027" ;
+    skos:prefLabel "Eichhörnchen"@de .
+
+concept:C028 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C028" ;
+    skos:prefLabel "Frosch"@de .
+
+entry:nn_appel a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Appel"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_appel ;
+    ontolex:sense sense:nn_appel.s1 ;
+    vartrans:relates relation:nn_appel--wf_appel ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_boom a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Boom"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_boom ;
+    ontolex:sense sense:nn_boom.s1 ;
+    vartrans:relates relation:nn_boom--wf_baum ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_botter a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Botter"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_botter ;
+    ontolex:sense sense:nn_botter.s1 ;
+    vartrans:relates relation:nn_botter--wf_botter ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_dag a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Dag"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_dag ;
+    ontolex:sense sense:nn_dag.s1 ;
+    vartrans:relates relation:nn_dag--wf_dag ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_deern a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Deern"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_deern ;
+    ontolex:sense sense:nn_deern.s1 ;
+    vartrans:relates relation:nn_deern--wf_wicht ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_fisch a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Fisch"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_fisch ;
+    ontolex:sense sense:nn_fisch.s1 ;
+    vartrans:relates relation:nn_fisch--wf_fisk ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_foot a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Foot"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_foot ;
+    ontolex:sense sense:nn_foot.s1 ;
+    vartrans:relates relation:nn_foot--wf_faut ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_groot a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "groot"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:nn_groot ;
+    ontolex:sense sense:nn_groot.s1 ;
+    vartrans:relates relation:nn_groot--wf_graut ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_huus a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Huus"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_huus ;
+    ontolex:sense sense:nn_huus.s1 ;
+    vartrans:relates relation:nn_huus--wf_hius ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_jung a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Jung"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_jung ;
+    ontolex:sense sense:nn_jung.s1 ;
+    vartrans:relates relation:nn_jung--wf_junge ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_kark a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kark"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_kark ;
+    ontolex:sense sense:nn_kark.s1 ;
+    vartrans:relates relation:nn_kark--wf_kiaerke ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_katt a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Katt"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_katt ;
+    ontolex:sense sense:nn_katt.s1 ;
+    vartrans:relates relation:nn_katt--wf_katte ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_kees a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kees"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_kees ;
+    ontolex:sense sense:nn_kees.s1 ;
+    vartrans:relates relation:nn_kees--wf_kiese ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_koh a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Koh"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_koh ;
+    ontolex:sense sense:nn_koh.s1 ;
+    vartrans:relates relation:nn_koh--wf_kau ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_kopp a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kopp"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_kopp ;
+    ontolex:sense sense:nn_kopp.s1 ;
+    vartrans:relates relation:nn_kopp--wf_kopp ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_luett a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "lütt"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:nn_luett ;
+    ontolex:sense sense:nn_luett.s1 ;
+    vartrans:relates relation:nn_luett--wf_lueck ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_maand a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Maand"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_maand ;
+    ontolex:sense sense:nn_maand.s1 ;
+    vartrans:relates relation:nn_maand--wf_maond ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_melk a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Melk"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_melk ;
+    ontolex:sense sense:nn_melk.s1 ;
+    vartrans:relates relation:nn_melk--wf_miaelk ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_peerd a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Peerd"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_peerd ;
+    ontolex:sense sense:nn_peerd.s1 ;
+    vartrans:relates relation:nn_peerd--wf_piaerd ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_regen a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Regen"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_regen ;
+    ontolex:sense sense:nn_regen.s1 ;
+    vartrans:relates relation:nn_regen--wf_riaegen ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_snacken a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "snacken"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:nn_snacken ;
+    ontolex:sense sense:nn_snacken.s1 ;
+    vartrans:relates relation:nn_snacken--wf_kueern ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_snee a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Snee"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_snee ;
+    ontolex:sense sense:nn_snee.s1 ;
+    vartrans:relates relation:nn_snee--wf_snei ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_suenn a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Sünn"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_suenn ;
+    ontolex:sense sense:nn_suenn.s1 ;
+    vartrans:relates relation:nn_suenn--wf_sunne ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_swien a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Swien"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_swien ;
+    ontolex:sense sense:nn_swien.s1 ;
+    vartrans:relates relation:nn_swien--wf_swien ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:nn_water a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Water"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_water ;
+    ontolex:sense sense:nn_water.s1 ;
+    vartrans:relates relation:nn_water--wf_woater ;
+    lind:sourceDictionary lexicon:nn .
+
+entry:wf_appel a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Appel"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_appel ;
+    ontolex:sense sense:wf_appel.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_baum a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Baum"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_baum ;
+    ontolex:sense sense:wf_baum.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_botter a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Botter"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_botter ;
+    ontolex:sense sense:wf_botter.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_dag a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Dag"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_dag ;
+    ontolex:sense sense:wf_dag.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_faut a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Faut"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_faut ;
+    ontolex:sense sense:wf_faut.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_fisk a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Fisk"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_fisk ;
+    ontolex:sense sense:wf_fisk.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_graut a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "graut"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:wf_graut ;
+    ontolex:sense sense:wf_graut.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_hius a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Hius"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_hius ;
+    ontolex:sense sense:wf_hius.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_junge a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Junge"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_junge ;
+    ontolex:sense sense:wf_junge.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_katte a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Katte"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_katte ;
+    ontolex:sense sense:wf_katte.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_kau a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kau"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_kau ;
+    ontolex:sense sense:wf_kau.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_kiaerke a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kiärke"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_kiaerke ;
+    ontolex:sense sense:wf_kiaerke.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_kiese a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kiese"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_kiese ;
+    ontolex:sense sense:wf_kiese.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_kopp a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Kopp"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_kopp ;
+    ontolex:sense sense:wf_kopp.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_kueern a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "küern"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:wf_kueern ;
+    ontolex:sense sense:wf_kueern.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_lueck a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "lück"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:wf_lueck ;
+    ontolex:sense sense:wf_lueck.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_maond a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Maond"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_maond ;
+    ontolex:sense sense:wf_maond.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_miaelk a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Miälk"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_miaelk ;
+    ontolex:sense sense:wf_miaelk.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_piaerd a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Piärd"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_piaerd ;
+    ontolex:sense sense:wf_piaerd.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_riaegen a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Riägen"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_riaegen ;
+    ontolex:sense sense:wf_riaegen.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_snei a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Snei"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_snei ;
+    ontolex:sense sense:wf_snei.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_sunne a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Sunne"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_sunne ;
+    ontolex:sense sense:wf_sunne.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_swien a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Swien"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_swien ;
+    ontolex:sense sense:wf_swien.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_wicht a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Wicht"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_wicht ;
+    ontolex:sense sense:wf_wicht.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+entry:wf_woater a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Woater"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:wf_woater ;
+    ontolex:sense sense:wf_woater.s1 ;
+    lind:sourceDictionary lexicon:wf .
+
+concept:C002 a skos:Concept ;
+    skos:altLabel "Trinkwasser"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C002" ;
+    skos:prefLabel "Wasser"@de .
+
+concept:C003 a skos:Concept ;
+    skos:altLabel "Frucht"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C003" ;
+    skos:prefLabel "Apfel"@de .
+
+concept:C004 a skos:Concept ;
+    skos:altLabel "Gaul"@de,
+        "Ross"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C004" ;
+    skos:prefLabel "Pferd"@de .
+
+concept:C005 a skos:Concept ;
+    skos:altLabel "Gotteshaus"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C005" ;
+    skos:prefLabel "Kirche"@de .
+
+concept:C006 a skos:Concept ;
+    skos:altLabel "reden"@de,
+        "sich unterhalten"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C006" ;
+    skos:prefLabel "sprechen"@de .
+
+concept:C007 a skos:Concept ;
+    skos:altLabel "junge Frau"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C007" ;
+    skos:prefLabel "Mädchen"@de .
+
+concept:C008 a skos:Concept ;
+    skos:altLabel "Knabe"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C008" ;
+    skos:prefLabel "Junge"@de .
+
+concept:C009 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C009" ;
+    skos:prefLabel "Milch"@de .
+
+concept:C010 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C010" ;
+    skos:prefLabel "Butter"@de .
+
+concept:C011 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C011" ;
+    skos:prefLabel "Käse"@de .
+
+concept:C013 a skos:Concept ;
+    skos:altLabel "Haupt"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C013" ;
+    skos:prefLabel "Kopf"@de .
+
+concept:C015 a skos:Concept ;
+    skos:altLabel "gering"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C015" ;
+    skos:prefLabel "klein"@de .
+
+concept:C017 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C017" ;
+    skos:prefLabel "Tag"@de .
+
+concept:C018 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C018" ;
+    skos:prefLabel "Schwein"@de .
+
+concept:C020 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C020" ;
+    skos:prefLabel "Katze"@de .
+
+concept:C021 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C021" ;
+    skos:prefLabel "Baum"@de .
+
+concept:C024 a skos:Concept ;
+    skos:altLabel "Niederschlag"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C024" ;
+    skos:prefLabel "Regen"@de .
+
+concept:C025 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C025" ;
+    skos:prefLabel "Schnee"@de .
+
+lexicon:nn a lime:Lexicon ;
+    rdfs:label "Kleines Nordniederdeutsches Wörterbuch (Demo)"@de ;
+    dct:source "wb_nordnds.xml" ;
+    lime:entry entry:nn_appel,
+        entry:nn_boom,
+        entry:nn_botter,
+        entry:nn_dag,
+        entry:nn_deern,
+        entry:nn_eekhoorn,
+        entry:nn_fisch,
+        entry:nn_foot,
+        entry:nn_groot,
+        entry:nn_hingst,
+        entry:nn_huus,
+        entry:nn_jung,
+        entry:nn_kark,
+        entry:nn_katt,
+        entry:nn_kees,
+        entry:nn_koh,
+        entry:nn_kopp,
+        entry:nn_luett,
+        entry:nn_maand,
+        entry:nn_melk,
+        entry:nn_peerd,
+        entry:nn_regen,
+        entry:nn_snacken,
+        entry:nn_snee,
+        entry:nn_suenn,
+        entry:nn_swien,
+        entry:nn_water ;
+    lime:language "nds" .
+
+lexicon:wf a lime:Lexicon ;
+    rdfs:label "Kleines Westfälisches Wörterbuch (Demo)"@de ;
+    dct:source "wb_westf.xml" ;
+    lime:entry entry:wf_appel,
+        entry:wf_baum,
+        entry:wf_botter,
+        entry:wf_dag,
+        entry:wf_faut,
+        entry:wf_fisk,
+        entry:wf_graut,
+        entry:wf_hius,
+        entry:wf_junge,
+        entry:wf_katte,
+        entry:wf_kau,
+        entry:wf_kiaerke,
+        entry:wf_kiepe,
+        entry:wf_kiese,
+        entry:wf_kopp,
+        entry:wf_kueern,
+        entry:wf_lueck,
+        entry:wf_maond,
+        entry:wf_miaelk,
+        entry:wf_piaerd,
+        entry:wf_pogge,
+        entry:wf_riaegen,
+        entry:wf_snei,
+        entry:wf_sunne,
+        entry:wf_swien,
+        entry:wf_wicht,
+        entry:wf_woater ;
+    lime:language "nds" .
+
+data:concept-scheme a skos:ConceptScheme ;
+    skos:prefLabel "LexLink-NDS Begriffsliste"@de .
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Westfälisches Testwörterbuch (Demo)</title></titleStmt>
+      <publicationStmt><p>Synthetische TESTDATEN für LexLink-NDS. Bei der Entwicklung nicht verwendet. Keine zitierfähigen Wörterbuchangaben.</p></publicationStmt>
+      <sourceDesc><p>Fiktive Auszüge, orthographisch angelehnt an westfälische Schreibungen.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="tw_haun" xml:lang="nds">
+        <form type="lemma"><orth>Haun</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tw_haun.s1"><def xml:lang="de">Henne, Haushuhn</def></sense>
+      </entry>
+      <entry xml:id="tw_braut" xml:lang="nds">
+        <form type="lemma"><orth>Braut</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tw_braut.s1"><def xml:lang="de">Brot, Brotlaib</def></sense>
+      </entry>
+      <entry xml:id="tw_flees" xml:lang="nds">
+        <form type="lemma"><orth>Flees</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tw_flees.s1"><def xml:lang="de">Fleisch, Speise</def></sense>
+      </entry>
+      <entry xml:id="tw_stein" xml:lang="nds">
+        <form type="lemma"><orth>Stein</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tw_stein.s1"><def xml:lang="de">Felsbrocken</def></sense>
+      </entry>
+      <entry xml:id="tw_bein" xml:lang="nds">
+        <form type="lemma"><orth>Bein</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tw_bein.s1"><def xml:lang="de">Knochen, Bein</def></sense>
+      </entry>
+      <entry xml:id="tw_tied" xml:lang="nds">
+        <form type="lemma"><orth>Tied</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="tw_tied.s1"><def xml:lang="de">Zeitpunkt</def></sense>
+      </entry>
+      <entry xml:id="tw_aerpel" xml:lang="nds">
+        <form type="lemma"><orth>Ärpel</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tw_aerpel.s1"><def xml:lang="de">Erdapfel</def></sense>
+      </entry>
+      <entry xml:id="tw_pier" xml:lang="nds">
+        <form type="lemma"><orth>Pier</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tw_pier.s1"><def xml:lang="de">Wurm, Regenwurm</def></sense>
+      </entry>
+      <entry xml:id="tw_huelen" xml:lang="nds">
+        <form type="lemma"><orth>hülen</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="tw_huelen.s1"><def xml:lang="de">weinen</def></sense>
+      </entry>
+      <entry xml:id="tw_arbaiten" xml:lang="nds">
+        <form type="lemma"><orth>arbaiten</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="tw_arbaiten.s1"><def xml:lang="de">schaffen</def></sense>
+      </entry>
+      <entry xml:id="tw_fix" xml:lang="nds">
+        <form type="lemma"><orth>fix</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="tw_fix.s1"><def xml:lang="de">schnell</def></sense>
+      </entry>
+      <entry xml:id="tw_paettken" xml:lang="nds">
+        <form type="lemma"><orth>Pättken</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tw_paettken.s1"><def xml:lang="de">Fußweg, Pfad</def></sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

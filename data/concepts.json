@@ -1,0 +1,33 @@
+{
+  "_comment": "Kleine Begriffsliste (Konzeptinventar) für das Entity Linking. In einem echten Projekt würde man hier z. B. auf GND, Wikidata oder ein projekteigenes Onomasiologie-Schema verlinken.",
+  "concepts": [
+    {"id": "C001", "label": "Haus", "alt": ["Wohngebäude", "Gebäude"]},
+    {"id": "C002", "label": "Wasser", "alt": ["Trinkwasser"]},
+    {"id": "C003", "label": "Apfel", "alt": ["Frucht"]},
+    {"id": "C004", "label": "Pferd", "alt": ["Ross", "Gaul"]},
+    {"id": "C005", "label": "Kirche", "alt": ["Gotteshaus"]},
+    {"id": "C006", "label": "sprechen", "alt": ["reden", "sich unterhalten"]},
+    {"id": "C007", "label": "Mädchen", "alt": ["junge Frau"]},
+    {"id": "C008", "label": "Junge", "alt": ["Knabe"]},
+    {"id": "C009", "label": "Milch", "alt": []},
+    {"id": "C010", "label": "Butter", "alt": []},
+    {"id": "C011", "label": "Käse", "alt": []},
+    {"id": "C012", "label": "Fisch", "alt": []},
+    {"id": "C013", "label": "Kopf", "alt": ["Haupt"]},
+    {"id": "C014", "label": "Fuß", "alt": []},
+    {"id": "C015", "label": "klein", "alt": ["gering"]},
+    {"id": "C016", "label": "groß", "alt": []},
+    {"id": "C017", "label": "Tag", "alt": []},
+    {"id": "C018", "label": "Schwein", "alt": []},
+    {"id": "C019", "label": "Kuh", "alt": ["Rind"]},
+    {"id": "C020", "label": "Katze", "alt": []},
+    {"id": "C021", "label": "Baum", "alt": []},
+    {"id": "C022", "label": "Sonne", "alt": []},
+    {"id": "C023", "label": "Mond", "alt": []},
+    {"id": "C024", "label": "Regen", "alt": ["Niederschlag"]},
+    {"id": "C025", "label": "Schnee", "alt": []},
+    {"id": "C026", "label": "Hengst", "alt": ["männliches Pferd"]},
+    {"id": "C027", "label": "Eichhörnchen", "alt": []},
+    {"id": "C028", "label": "Frosch", "alt": []}
+  ]
+}

@@ -1,0 +1,516 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kleines Westfälisches Wörterbuch (Demo)</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Synthetische Beispieldaten für das Demo-Projekt LexLink-NDS. Keine zitierfähigen Wörterbuchangaben.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Fiktive Auszüge, orthographisch angelehnt an westfälische Schreibungen.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="wf_hius" xml:lang="nds">
+        <form type="lemma">
+          <orth>Hius</orth>
+        </form>
+        <form type="normalized">
+          <orth>hus</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="wf_hius.s1">
+          <def xml:lang="de">Wohnhaus</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_huus" cert="high">nn_huus</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_woater" xml:lang="nds">
+        <form type="lemma">
+          <orth>Woater</orth>
+        </form>
+        <form type="normalized">
+          <orth>water</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="wf_woater.s1">
+          <def xml:lang="de">Wasser, Trinkwasser</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C002" cert="high">C002</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_water" cert="high">nn_water</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_appel" xml:lang="nds">
+        <form type="lemma">
+          <orth>Appel</orth>
+        </form>
+        <form type="normalized">
+          <orth>apel</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_appel.s1">
+          <def xml:lang="de">Apfel (Frucht)</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C003" cert="high">C003</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_appel" cert="high">nn_appel</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_piaerd" xml:lang="nds">
+        <form type="lemma">
+          <orth>Piärd</orth>
+        </form>
+        <form type="normalized">
+          <orth>perd</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="wf_piaerd.s1">
+          <def xml:lang="de">Pferd</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C004" cert="high">C004</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_peerd" cert="high">nn_peerd</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_kiaerke" xml:lang="nds">
+        <form type="lemma">
+          <orth>Kiärke</orth>
+        </form>
+        <form type="normalized">
+          <orth>kerk</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_kiaerke.s1">
+          <def xml:lang="de">Kirche</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C005" cert="high">C005</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_kark" cert="high">nn_kark</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_kueern" xml:lang="nds">
+        <form type="lemma">
+          <orth>küern</orth>
+        </form>
+        <form type="normalized">
+          <orth>kuern</orth>
+        </form>
+        <gramGrp>
+          <pos norm="VERB">Verb</pos>
+        </gramGrp>
+        <sense xml:id="wf_kueern.s1">
+          <def xml:lang="de">sprechen, sich unterhalten</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C006" cert="high">C006</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_snacken" cert="high">nn_snacken</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_wicht" xml:lang="nds">
+        <form type="lemma">
+          <orth>Wicht</orth>
+        </form>
+        <form type="normalized">
+          <orth>wicht</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="wf_wicht.s1">
+          <def xml:lang="de">Mädchen</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C007" cert="high">C007</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_deern" cert="high">nn_deern</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_junge" xml:lang="nds">
+        <form type="lemma">
+          <orth>Junge</orth>
+        </form>
+        <form type="normalized">
+          <orth>jung</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_junge.s1">
+          <def xml:lang="de">Junge</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C008" cert="high">C008</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_jung" cert="high">nn_jung</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_miaelk" xml:lang="nds">
+        <form type="lemma">
+          <orth>Miälk</orth>
+        </form>
+        <form type="normalized">
+          <orth>melk</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_miaelk.s1">
+          <def xml:lang="de">Milch</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C009" cert="high">C009</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_melk" cert="high">nn_melk</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_botter" xml:lang="nds">
+        <form type="lemma">
+          <orth>Botter</orth>
+        </form>
+        <form type="normalized">
+          <orth>boter</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_botter.s1">
+          <def xml:lang="de">Butter</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C010" cert="high">C010</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_botter" cert="high">nn_botter</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_kiese" xml:lang="nds">
+        <form type="lemma">
+          <orth>Kiese</orth>
+        </form>
+        <form type="normalized">
+          <orth>kis</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_kiese.s1">
+          <def xml:lang="de">Käse</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C011" cert="high">C011</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_kees" cert="high">nn_kees</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_fisk" xml:lang="nds">
+        <form type="lemma">
+          <orth>Fisk</orth>
+        </form>
+        <form type="normalized">
+          <orth>fisk</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_fisk.s1">
+          <def xml:lang="de">Wassertier mit Kiemen</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_fisch" cert="high">nn_fisch</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_kopp" xml:lang="nds">
+        <form type="lemma">
+          <orth>Kopp</orth>
+        </form>
+        <form type="normalized">
+          <orth>kop</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_kopp.s1">
+          <def xml:lang="de">Haupt</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C013" cert="high">C013</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_kopp" cert="high">nn_kopp</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_faut" xml:lang="nds">
+        <form type="lemma">
+          <orth>Faut</orth>
+        </form>
+        <form type="normalized">
+          <orth>fot</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_faut.s1">
+          <def xml:lang="de">unterer Teil des Beines</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_foot" cert="high">nn_foot</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_lueck" xml:lang="nds">
+        <form type="lemma">
+          <orth>lück</orth>
+        </form>
+        <form type="normalized">
+          <orth>luk</orth>
+        </form>
+        <gramGrp>
+          <pos norm="ADJ">Adj.</pos>
+        </gramGrp>
+        <sense xml:id="wf_lueck.s1">
+          <def xml:lang="de">klein, gering</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C015" cert="high">C015</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_luett" cert="high">nn_luett</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_graut" xml:lang="nds">
+        <form type="lemma">
+          <orth>graut</orth>
+        </form>
+        <form type="normalized">
+          <orth>grot</orth>
+        </form>
+        <gramGrp>
+          <pos norm="ADJ">Adj.</pos>
+        </gramGrp>
+        <sense xml:id="wf_graut.s1">
+          <def xml:lang="de">von bedeutender Größe</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_groot" cert="high">nn_groot</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_dag" xml:lang="nds">
+        <form type="lemma">
+          <orth>Dag</orth>
+        </form>
+        <form type="normalized">
+          <orth>dag</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_dag.s1">
+          <def xml:lang="de">Tag</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C017" cert="high">C017</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_dag" cert="high">nn_dag</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_swien" xml:lang="nds">
+        <form type="lemma">
+          <orth>Swien</orth>
+        </form>
+        <form type="normalized">
+          <orth>swin</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>n</gen>
+        </gramGrp>
+        <sense xml:id="wf_swien.s1">
+          <def xml:lang="de">Schwein</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C018" cert="high">C018</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_swien" cert="high">nn_swien</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_kau" xml:lang="nds">
+        <form type="lemma">
+          <orth>Kau</orth>
+        </form>
+        <form type="normalized">
+          <orth>ko</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_kau.s1">
+          <def xml:lang="de">weibliches Rind</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_koh" cert="high">nn_koh</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_katte" xml:lang="nds">
+        <form type="lemma">
+          <orth>Katte</orth>
+        </form>
+        <form type="normalized">
+          <orth>kat</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_katte.s1">
+          <def xml:lang="de">Katze</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C020" cert="high">C020</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_katt" cert="high">nn_katt</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_baum" xml:lang="nds">
+        <form type="lemma">
+          <orth>Baum</orth>
+        </form>
+        <form type="normalized">
+          <orth>bom</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_baum.s1">
+          <def xml:lang="de">Baum</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C021" cert="high">C021</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_boom" cert="high">nn_boom</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_sunne" xml:lang="nds">
+        <form type="lemma">
+          <orth>Sunne</orth>
+        </form>
+        <form type="normalized">
+          <orth>sun</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_sunne.s1">
+          <def xml:lang="de">Tagesgestirn</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_suenn" cert="high">nn_suenn</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_maond" xml:lang="nds">
+        <form type="lemma">
+          <orth>Maond</orth>
+        </form>
+        <form type="normalized">
+          <orth>mand</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_maond.s1">
+          <def xml:lang="de">Erdtrabant</def>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_maand" cert="high">nn_maand</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_riaegen" xml:lang="nds">
+        <form type="lemma">
+          <orth>Riägen</orth>
+        </form>
+        <form type="normalized">
+          <orth>regen</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_riaegen.s1">
+          <def xml:lang="de">Regen</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C024" cert="high">C024</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_regen" cert="high">nn_regen</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_snei" xml:lang="nds">
+        <form type="lemma">
+          <orth>Snei</orth>
+        </form>
+        <form type="normalized">
+          <orth>sne</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>m</gen>
+        </gramGrp>
+        <sense xml:id="wf_snei.s1">
+          <def xml:lang="de">Schnee</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C025" cert="high">C025</ref>
+        </sense>
+        <xr type="correspondence">
+          <ref target="wb_nordnds_enriched.xml#nn_snee" cert="high">nn_snee</ref>
+        </xr>
+      </entry>
+      <entry xml:id="wf_pogge" xml:lang="nds">
+        <form type="lemma">
+          <orth>Pogge</orth>
+        </form>
+        <form type="normalized">
+          <orth>pog</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_pogge.s1">
+          <def xml:lang="de">Frosch</def>
+          <ref type="concept" target="https://example.org/lexlink-nds/data/concept/C028" cert="high">C028</ref>
+        </sense>
+      </entry>
+      <entry xml:id="wf_kiepe" xml:lang="nds">
+        <form type="lemma">
+          <orth>Kiepe</orth>
+        </form>
+        <form type="normalized">
+          <orth>kip</orth>
+        </form>
+        <gramGrp>
+          <pos norm="NOUN">Subst.</pos>
+          <gen>f</gen>
+        </gramGrp>
+        <sense xml:id="wf_kiepe.s1">
+          <def xml:lang="de">Rückentragkorb</def>
+        </sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

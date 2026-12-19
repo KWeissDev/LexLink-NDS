@@ -1,0 +1,17 @@
+# Entsprechungen mit geringer Formähnlichkeit: Heteronyme (Deern / Wicht) oder starke Lautunterschiede (Kark / Kiärke)
+# Interessant für die Wortgeographie und als Hinweis auf fehlende Normalisierungsregeln.
+PREFIX ontolex:  <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX vartrans: <http://www.w3.org/ns/lemon/vartrans#>
+PREFIX lind:     <https://example.org/lexlink-nds/ontology#>
+
+SELECT ?formA ?formB ?formSim ?glossSim WHERE {
+  ?rel a lind:DialectalCorrespondence ;
+       vartrans:source/ontolex:canonicalForm ?fa ;
+       vartrans:target/ontolex:canonicalForm ?fb ;
+       lind:formSimilarity ?formSim ;
+       lind:glossSimilarity ?glossSim .
+  ?fa ontolex:writtenRep ?formA ; lind:normalizedRep ?na .
+  ?fb ontolex:writtenRep ?formB ; lind:normalizedRep ?nb .
+  FILTER (?formSim < 0.5)
+}
+ORDER BY ?formSim

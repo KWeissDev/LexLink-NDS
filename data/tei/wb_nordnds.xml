@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Kleines Nordniederdeutsches Wörterbuch (Demo)</title></titleStmt>
+      <publicationStmt><p>Synthetische Beispieldaten für das Demo-Projekt LexLink-NDS. Keine zitierfähigen Wörterbuchangaben.</p></publicationStmt>
+      <sourceDesc><p>Fiktive Auszüge, orthographisch angelehnt an nordniederdeutsche Schreibungen.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="nn_huus" xml:lang="nds">
+        <form type="lemma"><orth>Huus</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="nn_huus.s1"><def xml:lang="de">Haus, Wohngebäude</def></sense>
+      </entry>
+      <entry xml:id="nn_water" xml:lang="nds">
+        <form type="lemma"><orth>Water</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="nn_water.s1"><def xml:lang="de">Wasser</def></sense>
+      </entry>
+      <entry xml:id="nn_appel" xml:lang="nds">
+        <form type="lemma"><orth>Appel</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_appel.s1"><def xml:lang="de">Apfel</def></sense>
+      </entry>
+      <entry xml:id="nn_peerd" xml:lang="nds">
+        <form type="lemma"><orth>Peerd</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="nn_peerd.s1"><def xml:lang="de">Pferd</def></sense>
+      </entry>
+      <entry xml:id="nn_kark" xml:lang="nds">
+        <form type="lemma"><orth>Kark</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_kark.s1"><def xml:lang="de">Kirche, Gotteshaus</def></sense>
+      </entry>
+      <entry xml:id="nn_snacken" xml:lang="nds">
+        <form type="lemma"><orth>snacken</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="nn_snacken.s1"><def xml:lang="de">sprechen, reden</def></sense>
+      </entry>
+      <entry xml:id="nn_deern" xml:lang="nds">
+        <form type="lemma"><orth>Deern</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_deern.s1"><def xml:lang="de">Mädchen, junge Frau</def></sense>
+      </entry>
+      <entry xml:id="nn_jung" xml:lang="nds">
+        <form type="lemma"><orth>Jung</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_jung.s1"><def xml:lang="de">Junge, Knabe</def></sense>
+      </entry>
+      <entry xml:id="nn_melk" xml:lang="nds">
+        <form type="lemma"><orth>Melk</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_melk.s1"><def xml:lang="de">Milch</def></sense>
+      </entry>
+      <entry xml:id="nn_botter" xml:lang="nds">
+        <form type="lemma"><orth>Botter</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_botter.s1"><def xml:lang="de">Butter</def></sense>
+      </entry>
+      <entry xml:id="nn_kees" xml:lang="nds">
+        <form type="lemma"><orth>Kees</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_kees.s1"><def xml:lang="de">Käse</def></sense>
+      </entry>
+      <entry xml:id="nn_fisch" xml:lang="nds">
+        <form type="lemma"><orth>Fisch</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_fisch.s1"><def xml:lang="de">Fisch</def></sense>
+      </entry>
+      <entry xml:id="nn_kopp" xml:lang="nds">
+        <form type="lemma"><orth>Kopp</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_kopp.s1"><def xml:lang="de">Kopf</def></sense>
+      </entry>
+      <entry xml:id="nn_foot" xml:lang="nds">
+        <form type="lemma"><orth>Foot</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_foot.s1"><def xml:lang="de">Fuß</def></sense>
+      </entry>
+      <entry xml:id="nn_luett" xml:lang="nds">
+        <form type="lemma"><orth>lütt</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="nn_luett.s1"><def xml:lang="de">klein</def></sense>
+      </entry>
+      <entry xml:id="nn_groot" xml:lang="nds">
+        <form type="lemma"><orth>groot</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="nn_groot.s1"><def xml:lang="de">groß</def></sense>
+      </entry>
+      <entry xml:id="nn_dag" xml:lang="nds">
+        <form type="lemma"><orth>Dag</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_dag.s1"><def xml:lang="de">Tag</def></sense>
+      </entry>
+      <entry xml:id="nn_swien" xml:lang="nds">
+        <form type="lemma"><orth>Swien</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="nn_swien.s1"><def xml:lang="de">Schwein</def></sense>
+      </entry>
+      <entry xml:id="nn_koh" xml:lang="nds">
+        <form type="lemma"><orth>Koh</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_koh.s1"><def xml:lang="de">Kuh</def></sense>
+      </entry>
+      <entry xml:id="nn_katt" xml:lang="nds">
+        <form type="lemma"><orth>Katt</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_katt.s1"><def xml:lang="de">Katze</def></sense>
+      </entry>
+      <entry xml:id="nn_boom" xml:lang="nds">
+        <form type="lemma"><orth>Boom</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_boom.s1"><def xml:lang="de">Baum</def></sense>
+      </entry>
+      <entry xml:id="nn_suenn" xml:lang="nds">
+        <form type="lemma"><orth>Sünn</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="nn_suenn.s1"><def xml:lang="de">Sonne</def></sense>
+      </entry>
+      <entry xml:id="nn_maand" xml:lang="nds">
+        <form type="lemma"><orth>Maand</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_maand.s1"><def xml:lang="de">Mond</def></sense>
+      </entry>
+      <entry xml:id="nn_regen" xml:lang="nds">
+        <form type="lemma"><orth>Regen</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_regen.s1"><def xml:lang="de">Regen, Niederschlag</def></sense>
+      </entry>
+      <entry xml:id="nn_snee" xml:lang="nds">
+        <form type="lemma"><orth>Snee</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_snee.s1"><def xml:lang="de">Schnee</def></sense>
+      </entry>
+      <entry xml:id="nn_hingst" xml:lang="nds">
+        <form type="lemma"><orth>Hingst</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="nn_hingst.s1"><def xml:lang="de">Hengst, männliches Pferd</def></sense>
+      </entry>
+      <entry xml:id="nn_eekhoorn" xml:lang="nds">
+        <form type="lemma"><orth>Eekhoorn</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="nn_eekhoorn.s1"><def xml:lang="de">Eichhörnchen</def></sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

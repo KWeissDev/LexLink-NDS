@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt><title>Nordniederdeutsches Testwörterbuch (Demo)</title></titleStmt>
+      <publicationStmt><p>Synthetische TESTDATEN für LexLink-NDS. Bei der Entwicklung nicht verwendet. Keine zitierfähigen Wörterbuchangaben.</p></publicationStmt>
+      <sourceDesc><p>Fiktive Auszüge, orthographisch angelehnt an nordniederdeutsche Schreibungen.</p></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="tn_hohn" xml:lang="nds">
+        <form type="lemma"><orth>Hohn</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tn_hohn.s1"><def xml:lang="de">Huhn</def></sense>
+      </entry>
+      <entry xml:id="tn_broot" xml:lang="nds">
+        <form type="lemma"><orth>Broot</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tn_broot.s1"><def xml:lang="de">Brot</def></sense>
+      </entry>
+      <entry xml:id="tn_fleesch" xml:lang="nds">
+        <form type="lemma"><orth>Fleesch</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tn_fleesch.s1"><def xml:lang="de">Fleisch</def></sense>
+      </entry>
+      <entry xml:id="tn_steen" xml:lang="nds">
+        <form type="lemma"><orth>Steen</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tn_steen.s1"><def xml:lang="de">Stein</def></sense>
+      </entry>
+      <entry xml:id="tn_been" xml:lang="nds">
+        <form type="lemma"><orth>Been</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>n</gen></gramGrp>
+        <sense xml:id="tn_been.s1"><def xml:lang="de">Bein</def></sense>
+      </entry>
+      <entry xml:id="tn_tiet" xml:lang="nds">
+        <form type="lemma"><orth>Tiet</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="tn_tiet.s1"><def xml:lang="de">Zeit</def></sense>
+      </entry>
+      <entry xml:id="tn_tueffel" xml:lang="nds">
+        <form type="lemma"><orth>Tüffel</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="tn_tueffel.s1"><def xml:lang="de">Kartoffel</def></sense>
+      </entry>
+      <entry xml:id="tn_regenworm" xml:lang="nds">
+        <form type="lemma"><orth>Regenworm</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tn_regenworm.s1"><def xml:lang="de">Regenwurm</def></sense>
+      </entry>
+      <entry xml:id="tn_blarren" xml:lang="nds">
+        <form type="lemma"><orth>blarren</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="tn_blarren.s1"><def xml:lang="de">weinen, heulen</def></sense>
+      </entry>
+      <entry xml:id="tn_arbeiden" xml:lang="nds">
+        <form type="lemma"><orth>arbeiden</orth></form>
+        <gramGrp><pos norm="VERB">Verb</pos></gramGrp>
+        <sense xml:id="tn_arbeiden.s1"><def xml:lang="de">arbeiten</def></sense>
+      </entry>
+      <entry xml:id="tn_gau" xml:lang="nds">
+        <form type="lemma"><orth>gau</orth></form>
+        <gramGrp><pos norm="ADJ">Adj.</pos></gramGrp>
+        <sense xml:id="tn_gau.s1"><def xml:lang="de">schnell, flink</def></sense>
+      </entry>
+      <entry xml:id="tn_bruut" xml:lang="nds">
+        <form type="lemma"><orth>Bruut</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>f</gen></gramGrp>
+        <sense xml:id="tn_bruut.s1"><def xml:lang="de">Braut, Verlobte</def></sense>
+      </entry>
+      <entry xml:id="tn_stuut" xml:lang="nds">
+        <form type="lemma"><orth>Stuut</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tn_stuut.s1"><def xml:lang="de">Weißbrot</def></sense>
+      </entry>
+      <entry xml:id="tn_kloenschnack" xml:lang="nds">
+        <form type="lemma"><orth>Klönschnack</orth></form>
+        <gramGrp><pos norm="NOUN">Subst.</pos><gen>m</gen></gramGrp>
+        <sense xml:id="tn_kloenschnack.s1"><def xml:lang="de">Plauderei</def></sense>
+      </entry>
+    </body>
+  </text>
+</TEI>

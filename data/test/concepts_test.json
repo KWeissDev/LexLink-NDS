@@ -1,0 +1,18 @@
+{
+  "_comment": "Ergänzung der Begriffsliste um Begriffe des Testwortschatzes. Wird beim Testlauf zur Begriffsliste data/concepts.json hinzugefügt. Enthält nur Standardbegriffe, keine auf die Testglossen zugeschnittenen Alternativlabels.",
+  "concepts": [
+    {"id": "C101", "label": "Huhn", "alt": ["Henne"]},
+    {"id": "C102", "label": "Brot", "alt": []},
+    {"id": "C103", "label": "Fleisch", "alt": []},
+    {"id": "C104", "label": "Stein", "alt": []},
+    {"id": "C105", "label": "Bein", "alt": []},
+    {"id": "C106", "label": "Zeit", "alt": []},
+    {"id": "C107", "label": "Kartoffel", "alt": []},
+    {"id": "C108", "label": "Regenwurm", "alt": []},
+    {"id": "C109", "label": "weinen", "alt": []},
+    {"id": "C110", "label": "arbeiten", "alt": []},
+    {"id": "C111", "label": "schnell", "alt": []},
+    {"id": "C112", "label": "Braut", "alt": ["Verlobte"]},
+    {"id": "C113", "label": "Weißbrot", "alt": []}
+  ]
+}

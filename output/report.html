@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>LexLink-NDS – Pipeline-Bericht</title>
+<style>
+:root{--ink:#1d2433;--muted:#5b6473;--line:#e3e6ec;--bg:#f7f8fa;--acc:#1f5fa8;--ok:#1d7a46;--warn:#a86a00;--bad:#b3261e}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1080px;margin:0 auto;padding:40px 28px 80px}
+h1{font-size:30px;margin:0 0 6px}h2{font-size:20px;margin:44px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:15px;margin:22px 0 8px}p{margin:6px 0 10px;max-width:78ch}.muted{color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}.kpi b{display:block;font-size:24px}.kpi span{color:var(--muted);font-size:13px}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:16px 0}
+.flow div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px}.flow div b{display:block;font-size:12px;color:var(--acc);letter-spacing:.04em}
+.flow i{color:var(--muted);font-style:normal}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f0f2f5;font-weight:600;font-size:13px}
+tr:last-child td{border-bottom:0}td.num{text-align:right;font-variant-numeric:tabular-nums}
+.bar{display:inline-block;height:8px;border-radius:4px;background:var(--acc);vertical-align:middle;margin-right:6px}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;background:#eef2f8}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+pre{background:#11151c;color:#e6e9ef;padding:14px 16px;border-radius:10px;overflow:auto;font-size:12.5px;line-height:1.5}
+details{margin:8px 0}summary{cursor:pointer;color:var(--acc)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+footer{margin-top:48px;color:var(--muted);font-size:13px}
+</style></head><body><main>
+<p class="muted">Demo-Projekt · Computerlinguistik × digitale Lexikographie · <b>Entwicklungsdaten</b></p>
+<h1>LexLink-NDS</h1>
+<p>Automatische Erschließung, Normalisierung und Vernetzung zweier (synthetischer) niederdeutscher
+Dialektwörterbücher – von TEI-XML über Subword-Vektoren und Entity Linking bis zum validierten
+Knowledge Graph nach OntoLex-Lemon.</p>
+<div class="flow">
+ <div><b>EXTRACT</b>TEI-XML · XSD</div><i>→</i>
+ <div><b>NORMALIZE</b>Regelwerk</div><i>→</i>
+ <div><b>EMBED</b>Subword &amp; Glossen</div><i>→</i>
+ <div><b>LINK</b>Entity Linking</div><i>→</i>
+ <div><b>MATCH</b>semantisches Matching</div><i>→</i>
+ <div><b>LOAD</b>TEI + RDF/OWL</div><i>→</i>
+ <div><b>VALIDATE</b>XSD · SHACL</div><i>→</i>
+ <div><b>QUERY</b>SPARQL</div>
+</div>
+<div class="kpis">
+ <div class="kpi"><b>54</b><span>Einträge aus 2 TEI-Wörterbüchern</span></div>
+ <div class="kpi"><b>25</b><span>dialektale Entsprechungen</span></div>
+ <div class="kpi"><b>1.00</b><span>F1 gegen Goldstandard</span></div>
+ <div class="kpi"><b>46/54</b><span>Einträge mit Konzept verknüpft</span></div>
+ <div class="kpi"><b>1230</b><span>RDF-Tripel im Knowledge Graph</span></div>
+ <div class="kpi"><b class="ok">konform</b><span>SHACL · 0 Warnung(en)</span></div>
+</div>
+<h2>1 · Evaluation der Matching-Verfahren</h2><p>Verglichen werden drei Konfigurationen gegen einen manuell erstellten Goldstandard (25 Paare; ohne Gegenstück: 2 Einträge in Kleines Nordniederdeutsches Wörterbuch (Demo), 2 in Kleines Westfälisches Wörterbuch (Demo)). Die Zuordnung ist global 1:1 (Ungarische Methode); die Wortart ist harte Bedingung.</p><table><thead><tr><th>Verfahren</th><th>Precision</th><th>Recall</th><th>F1</th><th>TP</th><th>FP</th><th>FN</th></tr></thead><tbody><tr><td>nur Form (normalisiert, Subword)</td><td><span class='bar' style='width:80px'></span>1.00</td><td><span class='bar' style='width:64px'></span>0.80</td><td><span class='bar' style='width:71px'></span>0.89</td><td class='num'>20</td><td class='num'>0</td><td class='num'>5</td></tr><tr><td>nur Bedeutung (Glossen-Vektoren)</td><td><span class='bar' style='width:80px'></span>1.00</td><td><span class='bar' style='width:54px'></span>0.68</td><td><span class='bar' style='width:65px'></span>0.81</td><td class='num'>17</td><td class='num'>0</td><td class='num'>8</td></tr><tr><td>kombiniert (Form + Bedeutung + Konzept)</td><td><span class='bar' style='width:80px'></span>1.00</td><td><span class='bar' style='width:80px'></span>1.00</td><td><span class='bar' style='width:80px'></span>1.00</td><td class='num'>25</td><td class='num'>0</td><td class='num'>0</td></tr></tbody></table><p class='muted'>Reine Formähnlichkeit übersieht Heteronyme (verschiedene Wörter für denselben Begriff), reine Bedeutungsähnlichkeit scheitert an unterschiedlich formulierten Glossen. Die Kombination gleicht beide Schwächen teilweise aus.</p>
+<h2>2 · Gefundene Entsprechungen</h2><p>Kleines Nordniederdeutsches Wörterbuch (Demo) ↔ Kleines Westfälisches Wörterbuch (Demo)</p><table><thead><tr><th>Nordniederdt.</th><th>Westfälisch</th><th>Begriff</th><th>Form</th><th>Bedeutung</th><th>Gesamt</th><th>Gold</th></tr></thead><tbody><tr><td><b>Water</b></td><td><b>Woater</b></td><td>Wasser</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Appel</b></td><td><b>Appel</b></td><td>Apfel</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Peerd</b></td><td><b>Piärd</b></td><td>Pferd</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Jung</b></td><td><b>Junge</b></td><td>Junge</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Melk</b></td><td><b>Miälk</b></td><td>Milch</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Botter</b></td><td><b>Botter</b></td><td>Butter</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Dag</b></td><td><b>Dag</b></td><td>Tag</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Swien</b></td><td><b>Swien</b></td><td>Schwein</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Katt</b></td><td><b>Katte</b></td><td>Katze</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Boom</b></td><td><b>Baum</b></td><td>Baum</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Regen</b></td><td><b>Riägen</b></td><td>Regen</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Snee</b></td><td><b>Snei</b></td><td>Schnee</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='ok'>✔</span></td></tr><tr><td><b>lütt</b></td><td><b>lück</b></td><td>klein</td><td><span class='bar' style='width:23px'></span>0.38</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:59px'></span>0.98</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Kark</b></td><td><b>Kiärke</b></td><td>Kirche</td><td><span class='bar' style='width:19px'></span>0.32</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:59px'></span>0.98</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Kees</b></td><td><b>Kiese</b></td><td>Käse</td><td><span class='bar' style='width:11px'></span>0.19</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:59px'></span>0.98</td><td><span class='ok'>✔</span></td></tr><tr><td><b>snacken</b></td><td><b>küern</b></td><td>sprechen</td><td><span class='bar' style='width:5px'></span>0.09</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:59px'></span>0.98</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Deern</b></td><td><b>Wicht</b></td><td>Mädchen</td><td><span class='bar' style='width:2px'></span>0.01</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:59px'></span>0.98</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Kopp</b></td><td><b>Kopp</b></td><td>Kopf</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:58px'></span>0.97</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Huus</b></td><td><b>Hius</b></td><td>Haus</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:24px'></span>0.40</td><td><span class='bar' style='width:58px'></span>0.97</td><td><span class='ok'>✔</span></td></tr><tr><td><b>groot</b></td><td><b>graut</b></td><td>groß</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:5px'></span>0.08</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Fisch</b></td><td><b>Fisk</b></td><td>Fisch</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Foot</b></td><td><b>Faut</b></td><td>Fuß</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Sünn</b></td><td><b>Sunne</b></td><td>Sonne</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Maand</b></td><td><b>Maond</b></td><td>Mond</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr><tr><td><b>Koh</b></td><td><b>Kau</b></td><td>Kuh</td><td><span class='bar' style='width:60px'></span>1.00</td><td><span class='bar' style='width:2px'></span>0.00</td><td><span class='bar' style='width:57px'></span>0.95</td><td><span class='ok'>✔</span></td></tr></tbody></table>
+<h3>Ohne Entsprechung (korrekt offen gelassen?)</h3><table><thead><tr><th>Eintrag</th><th>Wörterbuch</th><th>Definition</th></tr></thead><tbody><tr><td>Hingst</td><td>nn</td><td>Hengst, männliches Pferd</td></tr><tr><td>Eekhoorn</td><td>nn</td><td>Eichhörnchen</td></tr><tr><td>Pogge</td><td>wf</td><td>Frosch</td></tr><tr><td>Kiepe</td><td>wf</td><td>Rückentragkorb</td></tr></tbody></table>
+<h2>3 · Orthographische Normalisierung</h2><p>Ein transparentes, erweiterbares Regelwerk bildet unterschiedliche Verschriftungen auf einen gemeinsamen Schlüssel ab. Jede Regelanwendung wird protokolliert und ist damit für Dialektolog*innen nachprüfbar.</p><table><thead><tr><th>Lemma</th><th>normalisiert</th><th>angewandte Regeln</th></tr></thead><tbody><tr><td><b>lütt</b></td><td><code>lut</code></td><td>Umlaut ü -&gt; u: <code>lütt</code> → <code>lutt</code><br>Doppelbuchstaben vereinfachen (Huus, Kopp): <code>lutt</code> → <code>lut</code></td></tr><tr><td><b>Sünn</b></td><td><code>sun</code></td><td>Umlaut ü -&gt; u: <code>sünn</code> → <code>sunn</code><br>Doppelbuchstaben vereinfachen (Huus, Kopp): <code>sunn</code> → <code>sun</code></td></tr><tr><td><b>Kiärke</b></td><td><code>kerk</code></td><td>Brechungsdiphthong iä -&gt; e (Piärd, Miälk): <code>kiärke</code> → <code>kerke</code><br>Auslautendes -e tilgen (Katte, Sunne): <code>kerke</code> → <code>kerk</code></td></tr><tr><td><b>Kiese</b></td><td><code>kis</code></td><td>Langvokal ie -&gt; i (Swien, Kiese): <code>kiese</code> → <code>kise</code><br>Auslautendes -e tilgen (Katte, Sunne): <code>kise</code> → <code>kis</code></td></tr><tr><td><b>lück</b></td><td><code>luk</code></td><td>Umlaut ü -&gt; u: <code>lück</code> → <code>luck</code><br>ck -&gt; k: <code>luck</code> → <code>luk</code></td></tr><tr><td><b>Katte</b></td><td><code>kat</code></td><td>Doppelbuchstaben vereinfachen (Huus, Kopp): <code>katte</code> → <code>kate</code><br>Auslautendes -e tilgen (Katte, Sunne): <code>kate</code> → <code>kat</code></td></tr></tbody></table>
+<h2>4 · Entity Linking auf die Begriffsliste</h2><p>Die standarddeutschen Bedeutungsangaben werden über Glossen-Vektoren (Zeichen-n-Gramme, TF-IDF) mit einem Konzeptinventar verknüpft (in der Praxis z. B. GND, Wikidata oder ein onomasiologisches Schema). Unter dem Schwellwert bleibt der Eintrag unverknüpft (NIL).</p><details><summary>Alle 54 Verknüpfungen anzeigen</summary><table><thead><tr><th>Lemma</th><th>Wb.</th><th>Definition</th><th>Konzept</th><th>Score</th></tr></thead><tbody><tr><td>Huus</td><td>nn</td><td>Haus, Wohngebäude</td><td>Haus <span class='tag'>C001</span></td><td class='num'>1.00</td></tr><tr><td>Water</td><td>nn</td><td>Wasser</td><td>Wasser <span class='tag'>C002</span></td><td class='num'>1.00</td></tr><tr><td>Appel</td><td>nn</td><td>Apfel</td><td>Apfel <span class='tag'>C003</span></td><td class='num'>1.00</td></tr><tr><td>Peerd</td><td>nn</td><td>Pferd</td><td>Pferd <span class='tag'>C004</span></td><td class='num'>1.00</td></tr><tr><td>Kark</td><td>nn</td><td>Kirche, Gotteshaus</td><td>Kirche <span class='tag'>C005</span></td><td class='num'>1.00</td></tr><tr><td>snacken</td><td>nn</td><td>sprechen, reden</td><td>sprechen <span class='tag'>C006</span></td><td class='num'>1.00</td></tr><tr><td>Deern</td><td>nn</td><td>Mädchen, junge Frau</td><td>Mädchen <span class='tag'>C007</span></td><td class='num'>1.00</td></tr><tr><td>Jung</td><td>nn</td><td>Junge, Knabe</td><td>Junge <span class='tag'>C008</span></td><td class='num'>1.00</td></tr><tr><td>Melk</td><td>nn</td><td>Milch</td><td>Milch <span class='tag'>C009</span></td><td class='num'>1.00</td></tr><tr><td>Botter</td><td>nn</td><td>Butter</td><td>Butter <span class='tag'>C010</span></td><td class='num'>1.00</td></tr><tr><td>Kees</td><td>nn</td><td>Käse</td><td>Käse <span class='tag'>C011</span></td><td class='num'>1.00</td></tr><tr><td>Fisch</td><td>nn</td><td>Fisch</td><td>Fisch <span class='tag'>C012</span></td><td class='num'>1.00</td></tr><tr><td>Kopp</td><td>nn</td><td>Kopf</td><td>Kopf <span class='tag'>C013</span></td><td class='num'>1.00</td></tr><tr><td>Foot</td><td>nn</td><td>Fuß</td><td>Fuß <span class='tag'>C014</span></td><td class='num'>1.00</td></tr><tr><td>lütt</td><td>nn</td><td>klein</td><td>klein <span class='tag'>C015</span></td><td class='num'>1.00</td></tr><tr><td>groot</td><td>nn</td><td>groß</td><td>groß <span class='tag'>C016</span></td><td class='num'>1.00</td></tr><tr><td>Dag</td><td>nn</td><td>Tag</td><td>Tag <span class='tag'>C017</span></td><td class='num'>1.00</td></tr><tr><td>Swien</td><td>nn</td><td>Schwein</td><td>Schwein <span class='tag'>C018</span></td><td class='num'>1.00</td></tr><tr><td>Koh</td><td>nn</td><td>Kuh</td><td>Kuh <span class='tag'>C019</span></td><td class='num'>1.00</td></tr><tr><td>Katt</td><td>nn</td><td>Katze</td><td>Katze <span class='tag'>C020</span></td><td class='num'>1.00</td></tr><tr><td>Boom</td><td>nn</td><td>Baum</td><td>Baum <span class='tag'>C021</span></td><td class='num'>1.00</td></tr><tr><td>Sünn</td><td>nn</td><td>Sonne</td><td>Sonne <span class='tag'>C022</span></td><td class='num'>1.00</td></tr><tr><td>Maand</td><td>nn</td><td>Mond</td><td>Mond <span class='tag'>C023</span></td><td class='num'>1.00</td></tr><tr><td>Regen</td><td>nn</td><td>Regen, Niederschlag</td><td>Regen <span class='tag'>C024</span></td><td class='num'>1.00</td></tr><tr><td>Snee</td><td>nn</td><td>Schnee</td><td>Schnee <span class='tag'>C025</span></td><td class='num'>1.00</td></tr><tr><td>Hingst</td><td>nn</td><td>Hengst, männliches Pferd</td><td>Hengst <span class='tag'>C026</span></td><td class='num'>1.00</td></tr><tr><td>Eekhoorn</td><td>nn</td><td>Eichhörnchen</td><td>Eichhörnchen <span class='tag'>C027</span></td><td class='num'>1.00</td></tr><tr><td>Hius</td><td>wf</td><td>Wohnhaus</td><td><span class='warn'>NIL</span></td><td class='num'>0.40</td></tr><tr><td>Woater</td><td>wf</td><td>Wasser, Trinkwasser</td><td>Wasser <span class='tag'>C002</span></td><td class='num'>1.00</td></tr><tr><td>Appel</td><td>wf</td><td>Apfel (Frucht)</td><td>Apfel <span class='tag'>C003</span></td><td class='num'>1.00</td></tr><tr><td>Piärd</td><td>wf</td><td>Pferd</td><td>Pferd <span class='tag'>C004</span></td><td class='num'>1.00</td></tr><tr><td>Kiärke</td><td>wf</td><td>Kirche</td><td>Kirche <span class='tag'>C005</span></td><td class='num'>1.00</td></tr><tr><td>küern</td><td>wf</td><td>sprechen, sich unterhalten</td><td>sprechen <span class='tag'>C006</span></td><td class='num'>1.00</td></tr><tr><td>Wicht</td><td>wf</td><td>Mädchen</td><td>Mädchen <span class='tag'>C007</span></td><td class='num'>1.00</td></tr><tr><td>Junge</td><td>wf</td><td>Junge</td><td>Junge <span class='tag'>C008</span></td><td class='num'>1.00</td></tr><tr><td>Miälk</td><td>wf</td><td>Milch</td><td>Milch <span class='tag'>C009</span></td><td class='num'>1.00</td></tr><tr><td>Botter</td><td>wf</td><td>Butter</td><td>Butter <span class='tag'>C010</span></td><td class='num'>1.00</td></tr><tr><td>Kiese</td><td>wf</td><td>Käse</td><td>Käse <span class='tag'>C011</span></td><td class='num'>1.00</td></tr><tr><td>Fisk</td><td>wf</td><td>Wassertier mit Kiemen</td><td><span class='warn'>NIL</span></td><td class='num'>0.43</td></tr><tr><td>Kopp</td><td>wf</td><td>Haupt</td><td>Kopf <span class='tag'>C013</span></td><td class='num'>1.00</td></tr><tr><td>Faut</td><td>wf</td><td>unterer Teil des Beines</td><td><span class='warn'>NIL</span></td><td class='num'>0.21</td></tr><tr><td>lück</td><td>wf</td><td>klein, gering</td><td>klein <span class='tag'>C015</span></td><td class='num'>1.00</td></tr><tr><td>graut</td><td>wf</td><td>von bedeutender Größe</td><td><span class='warn'>NIL</span></td><td class='num'>0.10</td></tr><tr><td>Dag</td><td>wf</td><td>Tag</td><td>Tag <span class='tag'>C017</span></td><td class='num'>1.00</td></tr><tr><td>Swien</td><td>wf</td><td>Schwein</td><td>Schwein <span class='tag'>C018</span></td><td class='num'>1.00</td></tr><tr><td>Kau</td><td>wf</td><td>weibliches Rind</td><td><span class='warn'>NIL</span></td><td class='num'>0.50</td></tr><tr><td>Katte</td><td>wf</td><td>Katze</td><td>Katze <span class='tag'>C020</span></td><td class='num'>1.00</td></tr><tr><td>Baum</td><td>wf</td><td>Baum</td><td>Baum <span class='tag'>C021</span></td><td class='num'>1.00</td></tr><tr><td>Sunne</td><td>wf</td><td>Tagesgestirn</td><td><span class='warn'>NIL</span></td><td class='num'>0.23</td></tr><tr><td>Maond</td><td>wf</td><td>Erdtrabant</td><td><span class='warn'>NIL</span></td><td class='num'>0.08</td></tr><tr><td>Riägen</td><td>wf</td><td>Regen</td><td>Regen <span class='tag'>C024</span></td><td class='num'>1.00</td></tr><tr><td>Snei</td><td>wf</td><td>Schnee</td><td>Schnee <span class='tag'>C025</span></td><td class='num'>1.00</td></tr><tr><td>Pogge</td><td>wf</td><td>Frosch</td><td>Frosch <span class='tag'>C028</span></td><td class='num'>1.00</td></tr><tr><td>Kiepe</td><td>wf</td><td>Rückentragkorb</td><td><span class='warn'>NIL</span></td><td class='num'>0.03</td></tr></tbody></table></details>
+<h2>5 · Qualitätssicherung</h2><div class='grid2'><div><h3>XSD (angereichertes TEI)</h3><ul><li>wb_nordnds_enriched.xml: <span class='ok'>gültig</span></li><li>wb_westf_enriched.xml: <span class='ok'>gültig</span></li></ul></div><div><h3>SHACL (Knowledge Graph)</h3><p>Konform: <b class='ok'>ja</b> · Verstöße: 0 · Warnungen: 0</p><p class='muted'>Geprüft u. a.: genau eine Grundform, Wortart aus kontrolliertem Inventar, Genus nur bei Substantiven, Definition @de, Konfidenz ∈ [0,1], Entsprechungen nur zwischen verschiedenen Wörterbüchern (SHACL-SPARQL).</p></div></div>
+<h2>6 · SPARQL-Auswertungen auf dem Knowledge Graph</h2>
+<h3>Alle automatisch gefundenen dialektalen Entsprechungen mit Konzept und Konfidenz <span class='tag'>01_entsprechungen.rq</span></h3><details><summary>Abfrage anzeigen</summary><pre># Alle automatisch gefundenen dialektalen Entsprechungen mit Konzept und Konfidenz
+PREFIX ontolex:  &lt;http://www.w3.org/ns/lemon/ontolex#&gt;
+PREFIX vartrans: &lt;http://www.w3.org/ns/lemon/vartrans#&gt;
+PREFIX skos:     &lt;http://www.w3.org/2004/02/skos/core#&gt;
+PREFIX lind:     &lt;https://example.org/lexlink-nds/ontology#&gt;
+
+SELECT ?formA ?formB ?begriff ?konfidenz WHERE {
+  ?rel a lind:DialectalCorrespondence ;
+       vartrans:source/ontolex:canonicalForm/ontolex:writtenRep ?formA ;
+       vartrans:target/ontolex:canonicalForm/ontolex:writtenRep ?formB ;
+       lind:confidence ?konfidenz .
+  OPTIONAL {
+    ?rel vartrans:source/ontolex:sense/ontolex:reference/skos:prefLabel ?begriff .
+  }
+}
+ORDER BY DESC(?konfidenz)
+</pre></details><table><thead><tr><th>formA</th><th>formB</th><th>begriff</th><th>konfidenz</th></tr></thead><tbody><tr><td>Water</td><td>Woater</td><td>Wasser</td><td>0.9988</td></tr><tr><td>Appel</td><td>Appel</td><td>Apfel</td><td>0.9988</td></tr><tr><td>Peerd</td><td>Piärd</td><td>Pferd</td><td>0.9988</td></tr><tr><td>Jung</td><td>Junge</td><td>Junge</td><td>0.9988</td></tr><tr><td>Melk</td><td>Miälk</td><td>Milch</td><td>0.9988</td></tr><tr><td>Botter</td><td>Botter</td><td>Butter</td><td>0.9988</td></tr><tr><td>Dag</td><td>Dag</td><td>Tag</td><td>0.9988</td></tr><tr><td>Swien</td><td>Swien</td><td>Schwein</td><td>0.9988</td></tr><tr><td>Katt</td><td>Katte</td><td>Katze</td><td>0.9988</td></tr><tr><td>Boom</td><td>Baum</td><td>Baum</td><td>0.9988</td></tr><tr><td>Regen</td><td>Riägen</td><td>Regen</td><td>0.9988</td></tr><tr><td>Snee</td><td>Snei</td><td>Schnee</td><td>0.9988</td></tr><tr><td>lütt</td><td>lück</td><td>klein</td><td>0.9841</td></tr><tr><td>Kark</td><td>Kiärke</td><td>Kirche</td><td>0.9826</td></tr><tr><td>Kees</td><td>Kiese</td><td>Käse</td><td>0.9795</td></tr><tr><td>snacken</td><td>küern</td><td>sprechen</td><td>0.9771</td></tr><tr><td>Deern</td><td>Wicht</td><td>Mädchen</td><td>0.9753</td></tr><tr><td>Kopp</td><td>Kopp</td><td>Kopf</td><td>0.9750</td></tr><tr><td>Huus</td><td>Hius</td><td>Haus</td><td>0.9691</td></tr><tr><td>groot</td><td>graut</td><td>groß</td><td>0.9536</td></tr><tr><td>Fisch</td><td>Fisk</td><td>Fisch</td><td>0.9500</td></tr><tr><td>Foot</td><td>Faut</td><td>Fuß</td><td>0.9500</td></tr><tr><td>Koh</td><td>Kau</td><td>Kuh</td><td>0.9500</td></tr><tr><td>Sünn</td><td>Sunne</td><td>Sonne</td><td>0.9500</td></tr><tr><td>Maand</td><td>Maond</td><td>Mond</td><td>0.9500</td></tr></tbody></table>
+<h3>Onomasiologische Sicht: Welche dialektalen Bezeichnungen gibt es pro Begriff? <span class='tag'>02_onomasiologie.rq</span></h3><details><summary>Abfrage anzeigen</summary><pre># Onomasiologische Sicht: Welche dialektalen Bezeichnungen gibt es pro Begriff?
+PREFIX ontolex: &lt;http://www.w3.org/ns/lemon/ontolex#&gt;
+PREFIX lime:    &lt;http://www.w3.org/ns/lemon/lime#&gt;
+PREFIX skos:    &lt;http://www.w3.org/2004/02/skos/core#&gt;
+PREFIX rdfs:    &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?begriff (COUNT(DISTINCT ?entry) AS ?anzahl)
+       (GROUP_CONCAT(DISTINCT ?form; separator=&quot; / &quot;) AS ?bezeichnungen)
+WHERE {
+  ?concept a skos:Concept ; skos:prefLabel ?begriff .
+  ?sense ontolex:reference ?concept .
+  ?entry ontolex:sense ?sense ;
+         ontolex:canonicalForm/ontolex:writtenRep ?form .
+}
+GROUP BY ?begriff
+HAVING (COUNT(DISTINCT ?form) &gt; 1)
+ORDER BY ?begriff
+</pre></details><table><thead><tr><th>begriff</th><th>anzahl</th><th>bezeichnungen</th></tr></thead><tbody><tr><td>Baum</td><td>2</td><td>Boom / Baum</td></tr><tr><td>Junge</td><td>2</td><td>Jung / Junge</td></tr><tr><td>Katze</td><td>2</td><td>Katt / Katte</td></tr><tr><td>Kirche</td><td>2</td><td>Kark / Kiärke</td></tr><tr><td>Käse</td><td>2</td><td>Kees / Kiese</td></tr><tr><td>Milch</td><td>2</td><td>Melk / Miälk</td></tr><tr><td>Mädchen</td><td>2</td><td>Deern / Wicht</td></tr><tr><td>Pferd</td><td>2</td><td>Peerd / Piärd</td></tr><tr><td>Regen</td><td>2</td><td>Regen / Riägen</td></tr><tr><td>Schnee</td><td>2</td><td>Snee / Snei</td></tr><tr><td>Wasser</td><td>2</td><td>Water / Woater</td></tr><tr><td>klein</td><td>2</td><td>lütt / lück</td></tr><tr><td>sprechen</td><td>2</td><td>snacken / küern</td></tr></tbody></table>
+<h3>Entsprechungen mit geringer Formähnlichkeit: Heteronyme (Deern / Wicht) oder starke Lautunterschiede (Kark / Kiärke) <span class='tag'>03_heteronyme.rq</span></h3><details><summary>Abfrage anzeigen</summary><pre># Entsprechungen mit geringer Formähnlichkeit: Heteronyme (Deern / Wicht) oder starke Lautunterschiede (Kark / Kiärke)
+# Interessant für die Wortgeographie und als Hinweis auf fehlende Normalisierungsregeln.
+PREFIX ontolex:  &lt;http://www.w3.org/ns/lemon/ontolex#&gt;
+PREFIX vartrans: &lt;http://www.w3.org/ns/lemon/vartrans#&gt;
+PREFIX lind:     &lt;https://example.org/lexlink-nds/ontology#&gt;
+
+SELECT ?formA ?formB ?formSim ?glossSim WHERE {
+  ?rel a lind:DialectalCorrespondence ;
+       vartrans:source/ontolex:canonicalForm ?fa ;
+       vartrans:target/ontolex:canonicalForm ?fb ;
+       lind:formSimilarity ?formSim ;
+       lind:glossSimilarity ?glossSim .
+  ?fa ontolex:writtenRep ?formA ; lind:normalizedRep ?na .
+  ?fb ontolex:writtenRep ?formB ; lind:normalizedRep ?nb .
+  FILTER (?formSim &lt; 0.5)
+}
+ORDER BY ?formSim
+</pre></details><table><thead><tr><th>formA</th><th>formB</th><th>formSim</th><th>glossSim</th></tr></thead><tbody><tr><td>Deern</td><td>Wicht</td><td>0.0114</td><td>1.0000</td></tr><tr><td>snacken</td><td>küern</td><td>0.0883</td><td>1.0000</td></tr><tr><td>Kees</td><td>Kiese</td><td>0.1912</td><td>1.0000</td></tr><tr><td>Kark</td><td>Kiärke</td><td>0.3184</td><td>1.0000</td></tr><tr><td>lütt</td><td>lück</td><td>0.3819</td><td>1.0000</td></tr></tbody></table>
+<h3>Abdeckungslücken: Einträge ohne Entsprechung im jeweils anderen Wörterbuch <span class='tag'>04_ohne_entsprechung.rq</span></h3><details><summary>Abfrage anzeigen</summary><pre># Abdeckungslücken: Einträge ohne Entsprechung im jeweils anderen Wörterbuch
+PREFIX ontolex:  &lt;http://www.w3.org/ns/lemon/ontolex#&gt;
+PREFIX vartrans: &lt;http://www.w3.org/ns/lemon/vartrans#&gt;
+PREFIX lind:     &lt;https://example.org/lexlink-nds/ontology#&gt;
+PREFIX rdfs:     &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
+
+SELECT ?woerterbuch ?form ?definition WHERE {
+  ?entry a ontolex:LexicalEntry ;
+         lind:sourceDictionary/rdfs:label ?woerterbuch ;
+         ontolex:canonicalForm/ontolex:writtenRep ?form ;
+         ontolex:sense/&lt;http://www.w3.org/2004/02/skos/core#definition&gt; ?definition .
+  FILTER NOT EXISTS { ?r vartrans:source|vartrans:target ?entry }
+}
+ORDER BY ?woerterbuch ?form
+</pre></details><table><thead><tr><th>woerterbuch</th><th>form</th><th>definition</th></tr></thead><tbody><tr><td>Kleines Nordniederdeutsches Wörterbuch (Demo)</td><td>Eekhoorn</td><td>Eichhörnchen</td></tr><tr><td>Kleines Nordniederdeutsches Wörterbuch (Demo)</td><td>Hingst</td><td>Hengst, männliches Pferd</td></tr><tr><td>Kleines Westfälisches Wörterbuch (Demo)</td><td>Kiepe</td><td>Rückentragkorb</td></tr><tr><td>Kleines Westfälisches Wörterbuch (Demo)</td><td>Pogge</td><td>Frosch</td></tr></tbody></table>
+<h2>7 · Ausgabeformate (Beispiel <i>Deern</i>)</h2><div class='grid2'><div><h3>Angereichertes TEI</h3><pre>&lt;entry xml:id=&quot;nn_deern&quot; xml:lang=&quot;nds&quot;&gt;
+        &lt;form type=&quot;lemma&quot;&gt;
+          &lt;orth&gt;Deern&lt;/orth&gt;
+        &lt;/form&gt;
+        &lt;form type=&quot;normalized&quot;&gt;
+          &lt;orth&gt;dern&lt;/orth&gt;
+        &lt;/form&gt;
+        &lt;gramGrp&gt;
+          &lt;pos norm=&quot;NOUN&quot;&gt;Subst.&lt;/pos&gt;
+          &lt;gen&gt;f&lt;/gen&gt;
+        &lt;/gramGrp&gt;
+        &lt;sense xml:id=&quot;nn_deern.s1&quot;&gt;
+          &lt;def xml:lang=&quot;de&quot;&gt;Mädchen, junge Frau&lt;/def&gt;
+          &lt;ref type=&quot;concept&quot; target=&quot;https://example.org/lexlink-nds/data/concept/C007&quot; cert=&quot;high&quot;&gt;C007&lt;/ref&gt;
+        &lt;/sense&gt;
+        &lt;xr type=&quot;correspondence&quot;&gt;
+          &lt;ref target=&quot;wb_westf_enriched.xml#wf_wicht&quot; cert=&quot;high&quot;&gt;wf_wicht&lt;/ref&gt;
+        &lt;/xr&gt;
+      &lt;/entry&gt;</pre></div><div><h3>RDF / OntoLex-Lemon (Turtle)</h3><pre>form:nn_deern a ontolex:Form ;
+    ontolex:writtenRep &quot;Deern&quot;@nds ;
+    lind:normalizedRep &quot;dern&quot; .
+
+relation:nn_deern--wf_wicht a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:nn_deern ;
+    vartrans:target entry:wf_wicht ;
+    lind:confidence 0.9753 ;
+    lind:formSimilarity 0.0114 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod &quot;kombiniert (Form + Bedeutung + Konzept)&quot; .
+
+sense:nn_deern.s1 a ontolex:LexicalSense ;
+    skos:definition &quot;Mädchen, junge Frau&quot;@de ;
+    ontolex:isLexicalizedSenseOf concept:C007 ;
+    ontolex:reference concept:C007 .
+
+entry:nn_deern a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label &quot;Deern&quot;@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:nn_deern ;
+    ontolex:sense sense:nn_deern.s1 ;
+    vartrans:relates relation:nn_deern--wf_wicht ;
+    lind:sourceDictionary lexicon:nn .</pre></div></div>
+<footer>Erzeugt von <code>run_pipeline.py</code> in 0.6 s · Daten sind synthetisch und dienen nur der Demonstration.</footer></main></body></html>

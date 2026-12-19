@@ -1,0 +1,14 @@
+# Abdeckungslücken: Einträge ohne Entsprechung im jeweils anderen Wörterbuch
+PREFIX ontolex:  <http://www.w3.org/ns/lemon/ontolex#>
+PREFIX vartrans: <http://www.w3.org/ns/lemon/vartrans#>
+PREFIX lind:     <https://example.org/lexlink-nds/ontology#>
+PREFIX rdfs:     <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?woerterbuch ?form ?definition WHERE {
+  ?entry a ontolex:LexicalEntry ;
+         lind:sourceDictionary/rdfs:label ?woerterbuch ;
+         ontolex:canonicalForm/ontolex:writtenRep ?form ;
+         ontolex:sense/<http://www.w3.org/2004/02/skos/core#definition> ?definition .
+  FILTER NOT EXISTS { ?r vartrans:source|vartrans:target ?entry }
+}
+ORDER BY ?woerterbuch ?form

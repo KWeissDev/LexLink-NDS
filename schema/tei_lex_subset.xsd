@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  XSD for the TEI subset used by LexLink-NDS (orientated on TEI Lex-0).
+  It validates both the raw input dictionaries and the enriched output
+  (normalised form, concept reference, cross-dictionary correspondences).
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tei="http://www.tei-c.org/ns/1.0"
+           xmlns:xml="http://www.w3.org/XML/1998/namespace"
+           targetNamespace="http://www.tei-c.org/ns/1.0"
+           elementFormDefault="qualified">
+
+  <xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="xml.xsd"/>
+
+  <!-- ===== simple types ===== -->
+  <xs:simpleType name="posNorm">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="NOUN"/>
+      <xs:enumeration value="VERB"/>
+      <xs:enumeration value="ADJ"/>
+      <xs:enumeration value="ADV"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="gender">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="m"/>
+      <xs:enumeration value="f"/>
+      <xs:enumeration value="n"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="formType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="lemma"/>
+      <xs:enumeration value="normalized"/>
+      <xs:enumeration value="variant"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="certainty">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="high"/>
+      <xs:enumeration value="medium"/>
+      <xs:enumeration value="low"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="nonEmpty">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===== header ===== -->
+  <xs:element name="TEI">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="tei:teiHeader"/>
+        <xs:element ref="tei:text"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="teiHeader">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="fileDesc">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="titleStmt">
+                <xs:complexType><xs:sequence>
+                  <xs:element name="title" type="tei:nonEmpty"/>
+                </xs:sequence></xs:complexType>
+              </xs:element>
+              <xs:element name="publicationStmt" type="tei:pContainer"/>
+              <xs:element name="sourceDesc" type="tei:pContainer"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="encodingDesc" type="tei:pContainer" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="pContainer">
+    <xs:sequence>
+      <xs:element name="p" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- ===== dictionary body ===== -->
+  <xs:element name="text">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="body">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="tei:entry" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="entry">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="form" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="orth" type="tei:nonEmpty"/>
+            </xs:sequence>
+            <xs:attribute name="type" type="tei:formType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="gramGrp">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="pos">
+                <xs:complexType>
+                  <xs:simpleContent>
+                    <xs:extension base="xs:string">
+                      <xs:attribute name="norm" type="tei:posNorm" use="required"/>
+                    </xs:extension>
+                  </xs:simpleContent>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="gen" type="tei:gender" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="sense" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="def">
+                <xs:complexType>
+                  <xs:simpleContent>
+                    <xs:extension base="tei:nonEmpty">
+                      <xs:attribute ref="xml:lang" use="required"/>
+                    </xs:extension>
+                  </xs:simpleContent>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="ref" type="tei:refType" minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+            <xs:attribute ref="xml:id" use="required"/>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="xr" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ref" type="tei:refType" maxOccurs="unbounded"/>
+            </xs:sequence>
+            <xs:attribute name="type" type="xs:string" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute ref="xml:id" use="required"/>
+      <xs:attribute ref="xml:lang" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="refType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="type" type="xs:string"/>
+        <xs:attribute name="target" type="xs:anyURI" use="required"/>
+        <xs:attribute name="cert" type="tei:certainty"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+</xs:schema>

@@ -1,0 +1,817 @@
+@prefix concept: <https://example.org/lexlink-nds/data/concept/> .
+@prefix data: <https://example.org/lexlink-nds/data/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix entry: <https://example.org/lexlink-nds/data/entry/> .
+@prefix form: <https://example.org/lexlink-nds/data/form/> .
+@prefix lexicon: <https://example.org/lexlink-nds/data/lexicon/> .
+@prefix lexinfo: <http://www.lexinfo.net/ontology/3.0/lexinfo#> .
+@prefix lime: <http://www.w3.org/ns/lemon/lime#> .
+@prefix lind: <https://example.org/lexlink-nds/ontology#> .
+@prefix ontolex: <http://www.w3.org/ns/lemon/ontolex#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix relation: <https://example.org/lexlink-nds/data/relation/> .
+@prefix sense: <https://example.org/lexlink-nds/data/sense/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vartrans: <http://www.w3.org/ns/lemon/vartrans#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+concept:C001 a skos:Concept ;
+    skos:altLabel "Gebäude"@de,
+        "Wohngebäude"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C001" ;
+    skos:prefLabel "Haus"@de .
+
+concept:C002 a skos:Concept ;
+    skos:altLabel "Trinkwasser"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C002" ;
+    skos:prefLabel "Wasser"@de .
+
+concept:C003 a skos:Concept ;
+    skos:altLabel "Frucht"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C003" ;
+    skos:prefLabel "Apfel"@de .
+
+concept:C004 a skos:Concept ;
+    skos:altLabel "Gaul"@de,
+        "Ross"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C004" ;
+    skos:prefLabel "Pferd"@de .
+
+concept:C005 a skos:Concept ;
+    skos:altLabel "Gotteshaus"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C005" ;
+    skos:prefLabel "Kirche"@de .
+
+concept:C006 a skos:Concept ;
+    skos:altLabel "reden"@de,
+        "sich unterhalten"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C006" ;
+    skos:prefLabel "sprechen"@de .
+
+concept:C007 a skos:Concept ;
+    skos:altLabel "junge Frau"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C007" ;
+    skos:prefLabel "Mädchen"@de .
+
+concept:C008 a skos:Concept ;
+    skos:altLabel "Knabe"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C008" ;
+    skos:prefLabel "Junge"@de .
+
+concept:C009 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C009" ;
+    skos:prefLabel "Milch"@de .
+
+concept:C010 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C010" ;
+    skos:prefLabel "Butter"@de .
+
+concept:C011 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C011" ;
+    skos:prefLabel "Käse"@de .
+
+concept:C012 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C012" ;
+    skos:prefLabel "Fisch"@de .
+
+concept:C013 a skos:Concept ;
+    skos:altLabel "Haupt"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C013" ;
+    skos:prefLabel "Kopf"@de .
+
+concept:C014 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C014" ;
+    skos:prefLabel "Fuß"@de .
+
+concept:C015 a skos:Concept ;
+    skos:altLabel "gering"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C015" ;
+    skos:prefLabel "klein"@de .
+
+concept:C016 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C016" ;
+    skos:prefLabel "groß"@de .
+
+concept:C017 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C017" ;
+    skos:prefLabel "Tag"@de .
+
+concept:C018 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C018" ;
+    skos:prefLabel "Schwein"@de .
+
+concept:C019 a skos:Concept ;
+    skos:altLabel "Rind"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C019" ;
+    skos:prefLabel "Kuh"@de .
+
+concept:C020 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C020" ;
+    skos:prefLabel "Katze"@de .
+
+concept:C021 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C021" ;
+    skos:prefLabel "Baum"@de .
+
+concept:C022 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C022" ;
+    skos:prefLabel "Sonne"@de .
+
+concept:C023 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C023" ;
+    skos:prefLabel "Mond"@de .
+
+concept:C024 a skos:Concept ;
+    skos:altLabel "Niederschlag"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C024" ;
+    skos:prefLabel "Regen"@de .
+
+concept:C025 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C025" ;
+    skos:prefLabel "Schnee"@de .
+
+concept:C026 a skos:Concept ;
+    skos:altLabel "männliches Pferd"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C026" ;
+    skos:prefLabel "Hengst"@de .
+
+concept:C027 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C027" ;
+    skos:prefLabel "Eichhörnchen"@de .
+
+concept:C028 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C028" ;
+    skos:prefLabel "Frosch"@de .
+
+entry:tn_arbeiden a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "arbeiden"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:tn_arbeiden ;
+    ontolex:sense sense:tn_arbeiden.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_bruut a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Bruut"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_bruut ;
+    ontolex:sense sense:tn_bruut.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_kloenschnack a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Klönschnack"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_kloenschnack ;
+    ontolex:sense sense:tn_kloenschnack.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_stuut a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Stuut"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_stuut ;
+    ontolex:sense sense:tn_stuut.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_tiet a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Tiet"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_tiet ;
+    ontolex:sense sense:tn_tiet.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_tueffel a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Tüffel"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_tueffel ;
+    ontolex:sense sense:tn_tueffel.s1 ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tw_aerpel a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Ärpel"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_aerpel ;
+    ontolex:sense sense:tw_aerpel.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_arbaiten a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "arbaiten"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:tw_arbaiten ;
+    ontolex:sense sense:tw_arbaiten.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_paettken a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Pättken"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_paettken ;
+    ontolex:sense sense:tw_paettken.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_tied a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Tied"@nds ;
+    lexinfo:gender lexinfo:feminine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_tied ;
+    ontolex:sense sense:tw_tied.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+form:tn_arbeiden a ontolex:Form ;
+    ontolex:writtenRep "arbeiden"@nds ;
+    lind:normalizedRep "arbeden" .
+
+form:tn_been a ontolex:Form ;
+    ontolex:writtenRep "Been"@nds ;
+    lind:normalizedRep "ben" .
+
+form:tn_blarren a ontolex:Form ;
+    ontolex:writtenRep "blarren"@nds ;
+    lind:normalizedRep "blaren" .
+
+form:tn_broot a ontolex:Form ;
+    ontolex:writtenRep "Broot"@nds ;
+    lind:normalizedRep "brot" .
+
+form:tn_bruut a ontolex:Form ;
+    ontolex:writtenRep "Bruut"@nds ;
+    lind:normalizedRep "brut" .
+
+form:tn_fleesch a ontolex:Form ;
+    ontolex:writtenRep "Fleesch"@nds ;
+    lind:normalizedRep "flesk" .
+
+form:tn_gau a ontolex:Form ;
+    ontolex:writtenRep "gau"@nds ;
+    lind:normalizedRep "go" .
+
+form:tn_hohn a ontolex:Form ;
+    ontolex:writtenRep "Hohn"@nds ;
+    lind:normalizedRep "hon" .
+
+form:tn_kloenschnack a ontolex:Form ;
+    ontolex:writtenRep "Klönschnack"@nds ;
+    lind:normalizedRep "klonsknak" .
+
+form:tn_regenworm a ontolex:Form ;
+    ontolex:writtenRep "Regenworm"@nds ;
+    lind:normalizedRep "regenworm" .
+
+form:tn_steen a ontolex:Form ;
+    ontolex:writtenRep "Steen"@nds ;
+    lind:normalizedRep "sten" .
+
+form:tn_stuut a ontolex:Form ;
+    ontolex:writtenRep "Stuut"@nds ;
+    lind:normalizedRep "stut" .
+
+form:tn_tiet a ontolex:Form ;
+    ontolex:writtenRep "Tiet"@nds ;
+    lind:normalizedRep "tit" .
+
+form:tn_tueffel a ontolex:Form ;
+    ontolex:writtenRep "Tüffel"@nds ;
+    lind:normalizedRep "tufel" .
+
+form:tw_aerpel a ontolex:Form ;
+    ontolex:writtenRep "Ärpel"@nds ;
+    lind:normalizedRep "erpel" .
+
+form:tw_arbaiten a ontolex:Form ;
+    ontolex:writtenRep "arbaiten"@nds ;
+    lind:normalizedRep "arbaiten" .
+
+form:tw_bein a ontolex:Form ;
+    ontolex:writtenRep "Bein"@nds ;
+    lind:normalizedRep "ben" .
+
+form:tw_braut a ontolex:Form ;
+    ontolex:writtenRep "Braut"@nds ;
+    lind:normalizedRep "brot" .
+
+form:tw_fix a ontolex:Form ;
+    ontolex:writtenRep "fix"@nds ;
+    lind:normalizedRep "fix" .
+
+form:tw_flees a ontolex:Form ;
+    ontolex:writtenRep "Flees"@nds ;
+    lind:normalizedRep "fles" .
+
+form:tw_haun a ontolex:Form ;
+    ontolex:writtenRep "Haun"@nds ;
+    lind:normalizedRep "hon" .
+
+form:tw_huelen a ontolex:Form ;
+    ontolex:writtenRep "hülen"@nds ;
+    lind:normalizedRep "hulen" .
+
+form:tw_paettken a ontolex:Form ;
+    ontolex:writtenRep "Pättken"@nds ;
+    lind:normalizedRep "petken" .
+
+form:tw_pier a ontolex:Form ;
+    ontolex:writtenRep "Pier"@nds ;
+    lind:normalizedRep "pir" .
+
+form:tw_stein a ontolex:Form ;
+    ontolex:writtenRep "Stein"@nds ;
+    lind:normalizedRep "sten" .
+
+form:tw_tied a ontolex:Form ;
+    ontolex:writtenRep "Tied"@nds ;
+    lind:normalizedRep "tid" .
+
+relation:tn_been--tw_bein a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_been ;
+    vartrans:target entry:tw_bein ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_blarren--tw_huelen a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_blarren ;
+    vartrans:target entry:tw_huelen ;
+    lind:confidence 0.9778 ;
+    lind:formSimilarity 0.1182 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_broot--tw_braut a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_broot ;
+    vartrans:target entry:tw_braut ;
+    lind:confidence 0.9988 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_fleesch--tw_flees a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_fleesch ;
+    vartrans:target entry:tw_flees ;
+    lind:confidence 0.9906 ;
+    lind:formSimilarity 0.6556 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_gau--tw_fix a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_gau ;
+    vartrans:target entry:tw_fix ;
+    lind:confidence 0.9756 ;
+    lind:formSimilarity 0.0246 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_hohn--tw_haun a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_hohn ;
+    vartrans:target entry:tw_haun ;
+    lind:confidence 0.9862 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.4716 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_regenworm--tw_pier a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_regenworm ;
+    vartrans:target entry:tw_pier ;
+    lind:confidence 0.9760 ;
+    lind:formSimilarity 0.0410 ;
+    lind:glossSimilarity 1.0000 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+relation:tn_steen--tw_stein a vartrans:LexicalRelation,
+        lind:DialectalCorrespondence ;
+    vartrans:category lind:correspondence ;
+    vartrans:source entry:tn_steen ;
+    vartrans:target entry:tw_stein ;
+    lind:confidence 0.9505 ;
+    lind:formSimilarity 1.0000 ;
+    lind:glossSimilarity 0.0110 ;
+    lind:matchMethod "kombiniert (Form + Bedeutung + Konzept)" .
+
+sense:tn_arbeiden.s1 a ontolex:LexicalSense ;
+    skos:definition "arbeiten"@de ;
+    ontolex:isLexicalizedSenseOf concept:C110 ;
+    ontolex:reference concept:C110 .
+
+sense:tn_been.s1 a ontolex:LexicalSense ;
+    skos:definition "Bein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C105 ;
+    ontolex:reference concept:C105 .
+
+sense:tn_blarren.s1 a ontolex:LexicalSense ;
+    skos:definition "weinen, heulen"@de ;
+    ontolex:isLexicalizedSenseOf concept:C109 ;
+    ontolex:reference concept:C109 .
+
+sense:tn_broot.s1 a ontolex:LexicalSense ;
+    skos:definition "Brot"@de ;
+    ontolex:isLexicalizedSenseOf concept:C102 ;
+    ontolex:reference concept:C102 .
+
+sense:tn_bruut.s1 a ontolex:LexicalSense ;
+    skos:definition "Braut, Verlobte"@de ;
+    ontolex:isLexicalizedSenseOf concept:C112 ;
+    ontolex:reference concept:C112 .
+
+sense:tn_fleesch.s1 a ontolex:LexicalSense ;
+    skos:definition "Fleisch"@de ;
+    ontolex:isLexicalizedSenseOf concept:C103 ;
+    ontolex:reference concept:C103 .
+
+sense:tn_gau.s1 a ontolex:LexicalSense ;
+    skos:definition "schnell, flink"@de ;
+    ontolex:isLexicalizedSenseOf concept:C111 ;
+    ontolex:reference concept:C111 .
+
+sense:tn_hohn.s1 a ontolex:LexicalSense ;
+    skos:definition "Huhn"@de ;
+    ontolex:isLexicalizedSenseOf concept:C101 ;
+    ontolex:reference concept:C101 .
+
+sense:tn_kloenschnack.s1 a ontolex:LexicalSense ;
+    skos:definition "Plauderei"@de .
+
+sense:tn_regenworm.s1 a ontolex:LexicalSense ;
+    skos:definition "Regenwurm"@de ;
+    ontolex:isLexicalizedSenseOf concept:C108 ;
+    ontolex:reference concept:C108 .
+
+sense:tn_steen.s1 a ontolex:LexicalSense ;
+    skos:definition "Stein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C104 ;
+    ontolex:reference concept:C104 .
+
+sense:tn_stuut.s1 a ontolex:LexicalSense ;
+    skos:definition "Weißbrot"@de ;
+    ontolex:isLexicalizedSenseOf concept:C113 ;
+    ontolex:reference concept:C113 .
+
+sense:tn_tiet.s1 a ontolex:LexicalSense ;
+    skos:definition "Zeit"@de ;
+    ontolex:isLexicalizedSenseOf concept:C106 ;
+    ontolex:reference concept:C106 .
+
+sense:tn_tueffel.s1 a ontolex:LexicalSense ;
+    skos:definition "Kartoffel"@de ;
+    ontolex:isLexicalizedSenseOf concept:C107 ;
+    ontolex:reference concept:C107 .
+
+sense:tw_aerpel.s1 a ontolex:LexicalSense ;
+    skos:definition "Erdapfel"@de .
+
+sense:tw_arbaiten.s1 a ontolex:LexicalSense ;
+    skos:definition "schaffen"@de .
+
+sense:tw_bein.s1 a ontolex:LexicalSense ;
+    skos:definition "Knochen, Bein"@de ;
+    ontolex:isLexicalizedSenseOf concept:C105 ;
+    ontolex:reference concept:C105 .
+
+sense:tw_braut.s1 a ontolex:LexicalSense ;
+    skos:definition "Brot, Brotlaib"@de ;
+    ontolex:isLexicalizedSenseOf concept:C102 ;
+    ontolex:reference concept:C102 .
+
+sense:tw_fix.s1 a ontolex:LexicalSense ;
+    skos:definition "schnell"@de ;
+    ontolex:isLexicalizedSenseOf concept:C111 ;
+    ontolex:reference concept:C111 .
+
+sense:tw_flees.s1 a ontolex:LexicalSense ;
+    skos:definition "Fleisch, Speise"@de ;
+    ontolex:isLexicalizedSenseOf concept:C103 ;
+    ontolex:reference concept:C103 .
+
+sense:tw_haun.s1 a ontolex:LexicalSense ;
+    skos:definition "Henne, Haushuhn"@de ;
+    ontolex:isLexicalizedSenseOf concept:C101 ;
+    ontolex:reference concept:C101 .
+
+sense:tw_huelen.s1 a ontolex:LexicalSense ;
+    skos:definition "weinen"@de ;
+    ontolex:isLexicalizedSenseOf concept:C109 ;
+    ontolex:reference concept:C109 .
+
+sense:tw_paettken.s1 a ontolex:LexicalSense ;
+    skos:definition "Fußweg, Pfad"@de .
+
+sense:tw_pier.s1 a ontolex:LexicalSense ;
+    skos:definition "Wurm, Regenwurm"@de ;
+    ontolex:isLexicalizedSenseOf concept:C108 ;
+    ontolex:reference concept:C108 .
+
+sense:tw_stein.s1 a ontolex:LexicalSense ;
+    skos:definition "Felsbrocken"@de .
+
+sense:tw_tied.s1 a ontolex:LexicalSense ;
+    skos:definition "Zeitpunkt"@de .
+
+concept:C104 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C104" ;
+    skos:prefLabel "Stein"@de .
+
+concept:C106 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C106" ;
+    skos:prefLabel "Zeit"@de .
+
+concept:C107 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C107" ;
+    skos:prefLabel "Kartoffel"@de .
+
+concept:C110 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C110" ;
+    skos:prefLabel "arbeiten"@de .
+
+concept:C112 a skos:Concept ;
+    skos:altLabel "Verlobte"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C112" ;
+    skos:prefLabel "Braut"@de .
+
+concept:C113 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C113" ;
+    skos:prefLabel "Weißbrot"@de .
+
+entry:tn_been a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Been"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_been ;
+    ontolex:sense sense:tn_been.s1 ;
+    vartrans:relates relation:tn_been--tw_bein ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_blarren a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "blarren"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:tn_blarren ;
+    ontolex:sense sense:tn_blarren.s1 ;
+    vartrans:relates relation:tn_blarren--tw_huelen ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_broot a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Broot"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_broot ;
+    ontolex:sense sense:tn_broot.s1 ;
+    vartrans:relates relation:tn_broot--tw_braut ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_fleesch a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Fleesch"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_fleesch ;
+    ontolex:sense sense:tn_fleesch.s1 ;
+    vartrans:relates relation:tn_fleesch--tw_flees ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_gau a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "gau"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:tn_gau ;
+    ontolex:sense sense:tn_gau.s1 ;
+    vartrans:relates relation:tn_gau--tw_fix ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_hohn a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Hohn"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_hohn ;
+    ontolex:sense sense:tn_hohn.s1 ;
+    vartrans:relates relation:tn_hohn--tw_haun ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_regenworm a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Regenworm"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_regenworm ;
+    ontolex:sense sense:tn_regenworm.s1 ;
+    vartrans:relates relation:tn_regenworm--tw_pier ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tn_steen a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Steen"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tn_steen ;
+    ontolex:sense sense:tn_steen.s1 ;
+    vartrans:relates relation:tn_steen--tw_stein ;
+    lind:sourceDictionary lexicon:tn .
+
+entry:tw_bein a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Bein"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_bein ;
+    ontolex:sense sense:tw_bein.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_braut a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Braut"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_braut ;
+    ontolex:sense sense:tw_braut.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_fix a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "fix"@nds ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm form:tw_fix ;
+    ontolex:sense sense:tw_fix.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_flees a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Flees"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_flees ;
+    ontolex:sense sense:tw_flees.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_haun a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Haun"@nds ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_haun ;
+    ontolex:sense sense:tw_haun.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_huelen a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "hülen"@nds ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm form:tw_huelen ;
+    ontolex:sense sense:tw_huelen.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_pier a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Pier"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_pier ;
+    ontolex:sense sense:tw_pier.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+entry:tw_stein a ontolex:LexicalEntry,
+        ontolex:Word ;
+    rdfs:label "Stein"@nds ;
+    lexinfo:gender lexinfo:masculine ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm form:tw_stein ;
+    ontolex:sense sense:tw_stein.s1 ;
+    lind:sourceDictionary lexicon:tw .
+
+concept:C101 a skos:Concept ;
+    skos:altLabel "Henne"@de ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C101" ;
+    skos:prefLabel "Huhn"@de .
+
+concept:C102 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C102" ;
+    skos:prefLabel "Brot"@de .
+
+concept:C103 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C103" ;
+    skos:prefLabel "Fleisch"@de .
+
+concept:C105 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C105" ;
+    skos:prefLabel "Bein"@de .
+
+concept:C108 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C108" ;
+    skos:prefLabel "Regenwurm"@de .
+
+concept:C109 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C109" ;
+    skos:prefLabel "weinen"@de .
+
+concept:C111 a skos:Concept ;
+    skos:inScheme data:concept-scheme ;
+    skos:notation "C111" ;
+    skos:prefLabel "schnell"@de .
+
+lexicon:tw a lime:Lexicon ;
+    rdfs:label "Westfälisches Testwörterbuch (Demo)"@de ;
+    dct:source "wb_westf_test.xml" ;
+    lime:entry entry:tw_aerpel,
+        entry:tw_arbaiten,
+        entry:tw_bein,
+        entry:tw_braut,
+        entry:tw_fix,
+        entry:tw_flees,
+        entry:tw_haun,
+        entry:tw_huelen,
+        entry:tw_paettken,
+        entry:tw_pier,
+        entry:tw_stein,
+        entry:tw_tied ;
+    lime:language "nds" .
+
+lexicon:tn a lime:Lexicon ;
+    rdfs:label "Nordniederdeutsches Testwörterbuch (Demo)"@de ;
+    dct:source "wb_nordnds_test.xml" ;
+    lime:entry entry:tn_arbeiden,
+        entry:tn_been,
+        entry:tn_blarren,
+        entry:tn_broot,
+        entry:tn_bruut,
+        entry:tn_fleesch,
+        entry:tn_gau,
+        entry:tn_hohn,
+        entry:tn_kloenschnack,
+        entry:tn_regenworm,
+        entry:tn_steen,
+        entry:tn_stuut,
+        entry:tn_tiet,
+        entry:tn_tueffel ;
+    lime:language "nds" .
+
+data:concept-scheme a skos:ConceptScheme ;
+    skos:prefLabel "LexLink-NDS Begriffsliste"@de .
+
